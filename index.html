@@ -1,0 +1,2348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=390, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Bilibili Player UX</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="phone-shell" id="app-shell">
+
+    <!-- ==================== 1:2 PlaybackScreen ==================== -->
+    <section class="screen is-active" id="screen-1-2" data-node-id="1:2" data-name="Bilibili Player UX · PlaybackScreen">
+      <div class="player-stage" data-node-id="1:82">
+        <img class="player-cover" src="./images/d4abed1e93f5e0d2.png" alt="安静的夜间书桌" />
+        <div class="player-scrim"></div>
+
+        <div class="player-topbar" data-node-id="1:91">
+          <button type="button" class="player-icon-btn" id="btn-1-92" data-node-id="1:92" aria-label="返回">
+            <img src="./images/961dd7376d64d3ed.svg" alt="" />
+          </button>
+          <p class="player-title-inline" data-node-id="1:96">专注力是如何被慢慢偷走的？</p>
+          <button type="button" class="player-icon-btn" id="btn-1-97" data-node-id="1:97" aria-label="播放提示">
+            <img src="./images/8cc3d141b9b3f0ab.svg" alt="" />
+          </button>
+        </div>
+
+        <div class="danmaku-chip left" data-node-id="1:86">这个画面好舒服</div>
+        <div class="danmaku-chip right" data-node-id="1:89">先收藏再看</div>
+
+        <div class="player-center-btn" data-node-id="1:102">
+          <img src="./images/f0e6c15701462051.svg" alt="暂停" />
+        </div>
+
+        <div class="player-jump-pill" data-node-id="1:124">
+          <img src="./images/a11005b952b21045.svg" alt="" />
+          <span class="jump-label">已跳转</span>
+          <span class="jump-time">回到 04:12</span>
+        </div>
+
+        <div class="player-bottom-controls" data-node-id="1:106">
+          <div class="player-slider-space" data-node-id="1:107"></div>
+          <div class="player-controls-row">
+            <img class="player-ctrl-icon" src="./images/b322d6e093454b19.svg" alt="播放控制" />
+            <span class="player-time">06:42 / 18:06</span>
+            <img class="player-ctrl-icon" src="./images/6c849c9d8f896138.svg" alt="音量" />
+            <img class="player-ctrl-icon sm" src="./images/177276eb94f5500b.svg" alt="全屏" />
+          </div>
+        </div>
+      </div>
+
+      <div class="playback-body" data-node-id="1:12">
+        <h2 class="playback-video-title" data-node-id="1:14">专注力是如何被慢慢偷走的？</h2>
+        <p class="playback-meta" data-node-id="1:17">46.8万播放 · 3小时前</p>
+
+        <div class="playback-author-row" data-node-id="1:19">
+          <div class="author-avatar-gradient">岛</div>
+          <div class="author-info-col">
+            <span class="author-name-blue">岛屿生活实验室</span>
+            <span class="author-fans">126.8万粉丝</span>
+          </div>
+          <div class="follow-btn">+ 关注</div>
+        </div>
+
+        <div class="playback-actions-grid" data-node-id="1:33">
+          <div class="playback-action-item">
+            <img src="./images/ed0d2b65f4809371.svg" alt="" />
+            <span>5.8万</span>
+          </div>
+          <div class="playback-action-item">
+            <img src="./images/fd4fed7f7e55ee76.svg" alt="" />
+            <span>收藏</span>
+          </div>
+          <div class="playback-action-item">
+            <img src="./images/6a3f087ae8300aad.svg" alt="" />
+            <span>分享</span>
+          </div>
+        </div>
+
+        <div class="danmaku-card-wrap">
+          <div class="danmaku-card" data-node-id="1:52">
+            <div class="danmaku-badge">弹</div>
+            <div class="danmaku-info">
+              <span class="danmaku-title">智能防挡弹幕</span>
+              <span class="danmaku-sub">已减少 72% 画面遮挡</span>
+            </div>
+            <div class="toggle-switch"><div class="toggle-knob"></div></div>
+          </div>
+        </div>
+
+        <div class="comments-header" data-node-id="1:64">
+          <span class="comments-title">评论</span>
+          <span class="comments-count">1.2万</span>
+        </div>
+
+        <div class="comment-row" data-node-id="1:68">
+          <div class="comment-avatar">M</div>
+          <div class="comment-body">
+            <span class="comment-user">Moonriver_</span>
+            <span class="comment-text">重新找回自己的节奏，是最近最重要的事。</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="playback-feedback-card" data-node-id="20:2">
+        <div class="feedback-check-icon">✓</div>
+        <p class="feedback-title">播放反馈</p>
+        <p class="feedback-sub">智能防挡已开启 · 已减少 72% 画面遮挡</p>
+        <button type="button" class="feedback-cta-btn" id="btn-20-7" data-node-id="20:7">查看播放提示</button>
+      </div>
+
+      <div class="floating-switcher" data-node-id="1:144">
+        <button type="button" class="switcher-tab home-tab" id="btn-1-149" data-node-id="1:149">Home</button>
+        <div class="switcher-tab is-active" data-node-id="1:145">沉浸播放</div>
+        <button type="button" class="switcher-tab" id="btn-1-147" data-node-id="1:147">收藏管理</button>
+      </div>
+
+      <button type="button" class="quick-menu-trigger" id="btn-20-36" data-node-id="20:36" aria-label="打开快捷菜单">
+        <img src="./images/6907a7c3abce9709.svg" alt="" />
+      </button>
+    </section>
+
+    <!-- ==================== 7:2 FavoriteScreen ==================== -->
+    <section class="screen fav-screen" id="screen-7-2" data-node-id="7:2" data-name="Bilibili Player UX · FavoriteScreen">
+      <div class="fav-header" data-node-id="7:24">
+        <button type="button" class="fav-back-btn" id="btn-7-25" data-node-id="7:25" aria-label="返回沉浸播放">
+          <img src="./images/babfecce488580bb.svg" alt="" />
+        </button>
+        <h2 class="fav-header-title" data-node-id="7:29">已选择 2 项</h2>
+        <span class="fav-done-btn" data-node-id="7:32">完成</span>
+      </div>
+
+      <div class="fav-folder-wrap">
+        <div class="fav-folder-card" data-node-id="7:34">
+          <div class="fav-folder-icon-box">
+            <img src="./images/25f44d3ed64bbf67.svg" alt="" />
+          </div>
+          <div class="fav-folder-meta">
+            <span class="fav-folder-name">稍后再看</span>
+            <span class="fav-folder-sub">128 个内容 · 仅自己可见</span>
+          </div>
+          <span class="fav-cancel-btn">取消</span>
+        </div>
+      </div>
+
+      <div class="fav-select-bar" data-node-id="7:48">
+        <div class="fav-select-all">
+          <span class="circle-checkbox"></span>
+          <span>全选</span>
+        </div>
+        <span class="fav-sort-label">最近收藏</span>
+      </div>
+
+      <div class="fav-list" data-node-id="7:54">
+        <div class="fav-row is-selected" data-node-id="7:55">
+          <span class="circle-checkbox is-checked"><img src="./images/15b116872a3ffac0.svg" alt="" /></span>
+          <div class="fav-thumb">
+            <img src="./images/24dd2b2215507c89.png" alt="" />
+            <div class="thumb-ring"></div>
+            <span class="thumb-watermark">B</span>
+            <span class="thumb-dur">12:34</span>
+          </div>
+          <div class="fav-row-info">
+            <span class="fav-row-title">为什么我们总在深夜想明白很多事？</span>
+            <span class="fav-row-author">思维实验室</span>
+            <span class="fav-progress-tag">看到 04:21</span>
+          </div>
+        </div>
+
+        <div class="fav-row" data-node-id="7:76">
+          <span class="circle-checkbox"></span>
+          <div class="fav-thumb">
+            <img src="./images/0d42e805f93f8230.png" alt="" />
+            <div class="thumb-ring"></div>
+            <span class="thumb-watermark">LESS</span>
+            <span class="thumb-dur">18:07</span>
+          </div>
+          <div class="fav-row-info">
+            <span class="fav-row-title">一口气看懂包豪斯设计</span>
+            <span class="fav-row-author">一页设计史</span>
+          </div>
+        </div>
+
+        <div class="fav-row is-selected" data-node-id="7:89">
+          <span class="circle-checkbox is-checked"><img src="./images/15b116872a3ffac0.svg" alt="" /></span>
+          <div class="fav-thumb">
+            <img src="./images/296e1e6401c1ee23.png" alt="" />
+            <div class="thumb-ring"></div>
+            <span class="thumb-watermark">B</span>
+            <span class="thumb-dur">52:16</span>
+          </div>
+          <div class="fav-row-info">
+            <span class="fav-row-title">雨天爵士｜适合工作的下午</span>
+            <span class="fav-row-author">Blue Note</span>
+          </div>
+        </div>
+
+        <div class="fav-row" data-node-id="7:104">
+          <span class="circle-checkbox"></span>
+          <div class="fav-thumb">
+            <img src="./images/2ebec150bb2e6de4.png" alt="" />
+            <div class="thumb-ring"></div>
+            <span class="thumb-watermark">LESS</span>
+            <span class="thumb-dur">24:42</span>
+          </div>
+          <div class="fav-row-info">
+            <span class="fav-row-title">东京散步：代官山到中目黑</span>
+            <span class="fav-row-author">City Walks</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-card" data-node-id="20:9">
+        <p class="timeline-title">观看时间线</p>
+        <p class="timeline-sub">查看进度与最近收藏</p>
+        <div class="timeline-pills">
+          <button type="button" class="timeline-pill is-active" id="btn-20-12" data-node-id="20:12">今天</button>
+          <button type="button" class="timeline-pill" id="btn-20-14" data-node-id="20:14">本周</button>
+          <button type="button" class="timeline-pill" id="btn-20-16" data-node-id="20:16">本月</button>
+          <button type="button" class="timeline-pill" id="btn-20-18" data-node-id="20:18">今年</button>
+        </div>
+        <div class="timeline-entries">
+          <div class="timeline-rule"></div>
+          <img class="timeline-dot" src="./images/9e1f746db03dd2c9.svg" alt="" />
+          <img class="timeline-dot sm" src="./images/b20820d0c02bf089.svg" alt="" />
+          <div>
+            <p class="timeline-entry-title">继续观看 · 04:21</p>
+            <p class="timeline-entry-sub">为什么我们总在深夜想明白很多事？</p>
+          </div>
+          <div>
+            <p class="timeline-entry-title">最近收藏</p>
+            <p class="timeline-entry-sub">稍后再看 · 仅自己可见</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="floating-switcher" data-node-id="7:131">
+        <button type="button" class="switcher-tab home-tab" id="btn-7-136" data-node-id="7:136">Home</button>
+        <button type="button" class="switcher-tab" id="btn-7-132" data-node-id="7:132">沉浸播放</button>
+        <div class="switcher-tab is-active" data-node-id="7:134">收藏管理</div>
+      </div>
+
+      <button type="button" class="quick-menu-trigger" id="btn-20-40" data-node-id="20:40" aria-label="打开快捷菜单">
+        <img src="./images/6907a7c3abce9709.svg" alt="" />
+      </button>
+
+      <div class="fav-footer" data-node-id="7:117">
+        <button type="button" class="fav-footer-btn" id="btn-7-118" data-node-id="7:118">
+          <img src="./images/70936634409f5934.svg" alt="" />
+          <span>移动到</span>
+        </button>
+        <button type="button" class="fav-footer-btn danger" id="btn-7-124" data-node-id="7:124">
+          <img src="./images/e0d8a1986974a453.svg" alt="" />
+          <span>移除收藏</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 8:2 FeedScreen (首页 · 推荐) ==================== -->
+    <section class="screen home-screen" id="screen-8-2" data-node-id="8:2" data-name="Bilibili Player UX · FeedScreen">
+      <div class="home-header" data-node-id="8:24">
+        <button type="button" class="home-avatar-btn" id="btn-60-9-a" data-node-id="60:9" aria-label="打开个人中心">
+          <img src="./images/7be2275a8806518c.png" alt="用户头像" />
+        </button>
+        <button type="button" class="home-search-pill" id="btn-20-31" data-node-id="20:31">
+          <img src="./images/b21555e47df9f938.svg" alt="" />
+          <span>搜索视频或 UP 主</span>
+        </button>
+        <div class="home-header-actions">
+          <button type="button" class="home-header-icon" id="btn-8-29" data-node-id="8:29" aria-label="消息中心">
+            <img src="./images/e743ae2e739852a0.svg" alt="" />
+          </button>
+          <span class="home-header-icon" data-node-id="8:33">
+            <img src="./images/bdd9c3e3be4d1689.svg" alt="" />
+          </span>
+        </div>
+      </div>
+
+      <div class="feed-tabs" data-node-id="8:37">
+        <div class="feed-tab is-active" data-node-id="8:38">推荐</div>
+        <button type="button" class="feed-tab" id="btn-8-42" data-node-id="8:42">关注</button>
+        <button type="button" class="feed-tab" id="btn-8-45" data-node-id="8:45">热门</button>
+      </div>
+
+      <div class="sub-chips-bar" data-node-id="8:47">
+        <span class="sub-chip is-active">为你推荐</span>
+        <span class="sub-chip">设计</span>
+        <span class="sub-chip">纪录片</span>
+        <button type="button" class="category-menu-btn" id="btn-8-55" data-node-id="8:55" aria-label="频道导航">
+          <img src="./images/8661b00ebb4249c4.svg" alt="" />
+        </button>
+      </div>
+
+      <div class="feed-content" data-node-id="8:62">
+        <div class="hero-article" id="btn-8-63" data-node-id="8:63" role="button" tabindex="0">
+          <!-- Original video state -->
+          <div id="feed-original-thumb" class="hero-thumb">
+            <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+            <div class="hero-thumb-grad"></div>
+            <span class="thumb-tag-tl">LIFE</span>
+            <span class="thumb-dur-br">12:48</span>
+          </div>
+          <div id="feed-original-meta">
+            <p class="hero-title">下班后的 3 小时，如何真正属于自己？</p>
+            <div class="reason-row">
+              <span class="reason-dot"></span>
+              <span class="reason-text">因为你看过「独处与生活」</span>
+            </div>
+            <div class="meta-more-row">
+              <span class="meta-gray">岛屿生活实验室 · 46.8万播放</span>
+              <span class="more-dots-rot"><img src="./images/4e0ca9abe56e5498.svg" alt="" /></span>
+            </div>
+          </div>
+
+          <!-- Reduced recommendation state (85:23) -->
+          <div id="feed-reduced-card" class="reduced-card hidden" data-node-id="85:23">
+            <div class="reduced-badge"><img src="./images/5bd3629bc8822b5d.svg" alt="" /></div>
+            <p class="reduced-title">Similar content reduced</p>
+            <button type="button" class="undo-btn" id="btn-85-28" data-node-id="85:28">Undo</button>
+          </div>
+        </div>
+
+        <div class="feed-list-article" data-node-id="8:91">
+          <div class="feed-list-thumb">
+            <img src="./images/37f7fd0f47ed5f6d.png" alt="" />
+            <div class="feed-list-thumb-grad"></div>
+            <span class="thumb-tag-tl">LESS</span>
+            <span class="thumb-dur-br">18:06</span>
+          </div>
+          <div class="feed-list-info">
+            <p class="feed-list-title">为什么好设计总是看起来很简单</p>
+            <div class="reason-row">
+              <span class="reason-dot"></span>
+              <span class="reason-text">设计区近期高质量内容</span>
+            </div>
+            <div class="feed-list-bottom">
+              <span class="meta-gray">一页设计史 · 46.8万播放</span>
+              <span class="more-dots-rot"><img src="./images/4e0ca9abe56e5498.svg" alt="" /></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="feed-list-article" data-node-id="8:116">
+          <div class="feed-list-thumb">
+            <img src="./images/1c3ffd337d0cd440.png" alt="" />
+            <div class="feed-list-thumb-grad"></div>
+            <span class="thumb-tag-tl">07:10</span>
+            <span class="thumb-dur-br">24:15</span>
+          </div>
+          <div class="feed-list-info">
+            <p class="feed-list-title">没有旁白的京都清晨｜4K 漫步</p>
+            <div class="reason-row">
+              <span class="reason-dot"></span>
+              <span class="reason-text">与你收藏的旅行视频相似</span>
+            </div>
+            <div class="feed-list-bottom">
+              <span class="meta-gray">Walk Slowly · 46.8万播放</span>
+              <span class="more-dots-rot"><img src="./images/4e0ca9abe56e5498.svg" alt="" /></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="feed-list-article" data-node-id="8:140">
+          <div class="feed-list-thumb">
+            <img src="./images/5219a1ba28b5d847.png" alt="" />
+            <div class="feed-list-thumb-grad"></div>
+            <span class="thumb-tag-tl">07:10</span>
+            <span class="thumb-dur-br">09:32</span>
+          </div>
+          <div class="feed-list-info">
+            <p class="feed-list-title">停止内耗：把注意力还给小事</p>
+            <div class="reason-row">
+              <span class="reason-dot"></span>
+              <span class="reason-text">本周新发布</span>
+            </div>
+            <div class="feed-list-bottom">
+              <span class="meta-gray">简单心理 · 46.8万播放</span>
+              <span class="more-dots-rot"><img src="./images/4e0ca9abe56e5498.svg" alt="" /></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-overview-card abs-home" data-node-id="20:27">
+        <p class="service-overview-title">发现好内容</p>
+        <p class="service-overview-sub">探索推荐、收藏与观看进度</p>
+        <div class="spot-artwork">
+          <img class="spot-rear" src="./images/146cedb0d23c7c5a.svg" alt="" />
+          <img class="spot-front" src="./images/16c02287f1735d4e.svg" alt="" />
+          <img class="spot-sparkle" src="./images/7953c622e56ee898.svg" alt="" />
+        </div>
+      </div>
+
+      <div class="floating-switcher" data-node-id="8:191">
+        <div class="switcher-tab home-tab is-active" data-node-id="8:196">Home</div>
+        <button type="button" class="switcher-tab" id="btn-8-192" data-node-id="8:192">沉浸播放</button>
+        <button type="button" class="switcher-tab" id="btn-8-194" data-node-id="8:194">收藏管理</button>
+      </div>
+
+      <button type="button" class="quick-menu-trigger" id="btn-20-44" data-node-id="20:44" aria-label="打开快捷菜单">
+        <img src="./images/6907a7c3abce9709.svg" alt="" />
+      </button>
+
+      <div class="bottom-nav abs-bottom" data-node-id="8:164">
+        <div class="nav-item is-active" data-node-id="8:165">
+          <span class="nav-icon"><img src="./images/d62fc8f843e5cf20.svg" alt="" /></span>
+          <span>首页</span>
+        </div>
+        <button type="button" class="nav-item" id="btn-8-170" data-node-id="8:170">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </button>
+        <button type="button" class="nav-submit-btn" id="btn-8-176" data-node-id="8:176" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <button type="button" class="nav-item" id="btn-8-179" data-node-id="8:179">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-8-185" data-node-id="8:185">
+          <span class="nav-icon"><img src="./images/163329362f6aecfb.svg" alt="" /></span>
+          <span>我的</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 67:2 Video Submission ==================== -->
+    <section class="screen std-screen" id="screen-67-2" data-node-id="67:2" data-name="视频投稿 · Video submission">
+      <div class="std-nav" data-node-id="67:3">
+        <button type="button" class="std-nav-back lg" id="btn-67-6" data-node-id="67:6" aria-label="返回">
+          <img src="./images/41a2507be1a407a5.svg" alt="" />
+        </button>
+        <h2 class="std-nav-title sm">视频投稿</h2>
+      </div>
+
+      <div class="submit-body" data-node-id="67:4">
+        <div>
+          <h1 class="submit-h1">创建视频投稿</h1>
+          <p class="submit-sub">添加视频，填写信息后即可发布。</p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <span class="submit-sec-label">视频素材</span>
+          <div class="upload-dropzone">
+            <div class="upload-icon-box"><img src="./images/c62cd862d9f559f2.svg" alt="" /></div>
+            <span class="upload-cta">选择视频</span>
+            <span class="upload-hint">从相册选择要投稿的视频</span>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:9px;">
+          <span class="submit-sec-label">作品信息</span>
+          <div class="submit-form-card">
+            <div class="submit-field">
+              <span class="submit-field-label">标题</span>
+              <span class="submit-field-placeholder">为视频填写标题</span>
+            </div>
+            <div class="submit-divider"></div>
+            <div class="submit-field tall">
+              <span class="submit-field-label">简介（选填）</span>
+              <span class="submit-field-placeholder">介绍一下你的视频</span>
+            </div>
+            <div class="submit-divider"></div>
+            <div class="submit-cover-row">
+              <div class="submit-cover-icon-box"><img src="./images/cfe35728cc74ddc5.svg" alt="" /></div>
+              <div class="submit-cover-meta">
+                <span class="submit-field-label">封面</span>
+                <span class="submit-cover-sub">选择视频后可设置封面</span>
+              </div>
+              <img style="width:17px;height:17px;" src="./images/7124d67fc0d94541.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="submit-footer" data-node-id="67:5">
+        <span class="submit-footer-hint">请添加视频并填写标题</span>
+        <div class="submit-publish-btn">发布投稿</div>
+      </div>
+    </section>
+
+    <!-- ==================== 68:2 Dynamics ==================== -->
+    <section class="screen std-screen" id="screen-68-2" data-node-id="68:2" data-name="动态 · Dynamics">
+      <div class="page-title-bar"><h1>动态</h1></div>
+
+      <div class="dyn-body" data-node-id="68:4">
+        <div class="dyn-filter-row">
+          <span class="dyn-chip is-active">全部动态</span>
+          <span class="dyn-chip">视频</span>
+        </div>
+
+        <button type="button" class="dyn-card" id="btn-68-86" data-node-id="68:86">
+          <div class="dyn-author-row">
+            <img src="./images/9d84289359451bcc.png" alt="" />
+            <div>
+              <p class="dyn-author-name">岛屿生活实验室</p>
+              <p class="dyn-author-action">发布了视频</p>
+            </div>
+          </div>
+          <div class="dyn-cover">
+            <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+            <span class="dur-badge-dark">12:48</span>
+          </div>
+          <div>
+            <p class="dyn-video-title">下班后的 3 小时，如何真正属于自己？</p>
+            <p class="dyn-video-meta">独处与生活 · 46.8万播放</p>
+          </div>
+        </button>
+
+        <div class="dyn-card" data-node-id="68:98">
+          <div class="dyn-author-row">
+            <img src="./images/859e32ad715fed83.png" alt="" />
+            <div>
+              <p class="dyn-author-name">Walk Slowly</p>
+              <p class="dyn-author-action">发布了视频</p>
+            </div>
+          </div>
+          <div class="dyn-cover">
+            <img src="./images/1c3ffd337d0cd440.png" alt="" />
+            <span class="dur-badge-dark">24:15</span>
+          </div>
+          <div>
+            <p class="dyn-video-title">没有旁白的京都清晨｜4K 漫步</p>
+            <p class="dyn-video-meta">城市漫步 · 46.8万播放</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav" data-node-id="68:5">
+        <button type="button" class="nav-item" id="btn-68-6" data-node-id="68:6">
+          <span class="nav-icon"><img src="./images/488fa775a8608e2d.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <div class="nav-item is-active" data-node-id="68:10">
+          <span class="nav-icon"><img src="./images/4ae0099b93312840.svg" alt="" /></span>
+          <span>动态</span>
+        </div>
+        <button type="button" class="nav-submit-btn" id="btn-68-15" data-node-id="68:15" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <button type="button" class="nav-item" id="btn-68-18" data-node-id="68:18">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-68-23" data-node-id="68:23">
+          <span class="nav-icon"><img src="./images/163329362f6aecfb.svg" alt="" /></span>
+          <span>我的</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 68:28 Discover ==================== -->
+    <section class="screen std-screen" id="screen-68-28" data-node-id="68:28" data-name="发现 · Discover">
+      <div class="page-title-bar"><h1>发现</h1></div>
+
+      <div class="disc-body" data-node-id="68:30">
+        <button type="button" class="disc-search-bar" id="btn-68-111" data-node-id="68:111">
+          <img src="./images/b21555e47df9f938.svg" alt="" />
+          <span>搜索视频或 UP 主</span>
+        </button>
+
+        <div class="service-overview-card" data-node-id="68:116">
+          <p class="service-overview-title">发现好内容</p>
+          <p class="service-overview-sub">探索推荐、收藏与观看进度</p>
+          <div class="spot-artwork">
+            <img class="spot-rear" src="./images/146cedb0d23c7c5a.svg" alt="" />
+            <img class="spot-front" src="./images/16c02287f1735d4e.svg" alt="" />
+            <img class="spot-sparkle" src="./images/7953c622e56ee898.svg" alt="" />
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <h2 class="disc-sec-title">主题探索</h2>
+          <div class="topic-grid">
+            <div class="topic-card">
+              <img src="./images/37f7fd0f47ed5f6d.png" alt="" />
+              <div class="topic-label">设计灵感</div>
+            </div>
+            <div class="topic-card">
+              <img src="./images/2ebec150bb2e6de4.png" alt="" />
+              <div class="topic-label">城市漫步</div>
+            </div>
+            <div class="topic-card">
+              <img src="./images/296e1e6401c1ee23.png" alt="" />
+              <div class="topic-label">音乐与放松</div>
+            </div>
+            <div class="topic-card">
+              <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+              <div class="topic-label">独处与生活</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <h2 class="disc-sec-title">热门视频</h2>
+          <div class="hot-list-card">
+            <div class="hot-list-row">
+              <span class="hot-rank">01</span>
+              <img class="hot-thumb" src="./images/37f7fd0f47ed5f6d.png" alt="" />
+              <div>
+                <p class="hot-title">为什么好设计总是看起来很简单</p>
+                <p class="hot-author">一页设计史</p>
+              </div>
+            </div>
+            <div class="hot-list-row">
+              <span class="hot-rank">02</span>
+              <img class="hot-thumb" src="./images/1c3ffd337d0cd440.png" alt="" />
+              <div>
+                <p class="hot-title">没有旁白的京都清晨｜4K 漫步</p>
+                <p class="hot-author">Walk Slowly</p>
+              </div>
+            </div>
+            <div class="hot-list-row">
+              <span class="hot-rank">03</span>
+              <img class="hot-thumb" src="./images/5219a1ba28b5d847.png" alt="" />
+              <div>
+                <p class="hot-title">停止内耗：把注意力还给小事</p>
+                <p class="hot-author">简单心理</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav" data-node-id="68:31">
+        <button type="button" class="nav-item" id="btn-68-32" data-node-id="68:32">
+          <span class="nav-icon"><img src="./images/488fa775a8608e2d.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-68-36" data-node-id="68:36">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </button>
+        <button type="button" class="nav-submit-btn" id="btn-68-41" data-node-id="68:41" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <div class="nav-item is-active" data-node-id="68:44">
+          <span class="nav-icon"><img src="./images/59f575799eb3acfb.svg" alt="" /></span>
+          <span>发现</span>
+        </div>
+        <button type="button" class="nav-item" id="btn-68-49" data-node-id="68:49">
+          <span class="nav-icon"><img src="./images/163329362f6aecfb.svg" alt="" /></span>
+          <span>我的</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 68:54 Mine ==================== -->
+    <section class="screen std-screen tint" id="screen-68-54" data-node-id="68:54" data-name="我的 · Mine">
+      <div class="page-title-bar"><h1>我的</h1></div>
+
+      <div class="mine-body" data-node-id="68:56">
+        <div class="profile-card">
+          <span class="profile-kicker">个人中心</span>
+          <div class="profile-user-row">
+            <img class="profile-avatar-lg" src="./images/6ee83c5c7bbe6ba0.png" alt="林小岛" />
+            <div>
+              <p class="profile-name">林小岛</p>
+              <p class="profile-sub">示例账号</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <span class="menu-section-title">常用功能</span>
+          <div class="menu-list-box">
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/104ae29eece3734b.svg" alt="" /></div>
+              <span class="menu-row-label">观看历史</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/57c7b547e452e2a9.svg" alt="" /></div>
+              <span class="menu-row-label">我的收藏</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/d225c9d230c29164.svg" alt="" /></div>
+              <span class="menu-row-label">稍后再看</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <span class="menu-section-title">推荐服务</span>
+          <div class="menu-list-box">
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/83f813280db9ab77.svg" alt="" /></div>
+              <span class="menu-row-label">发现好内容</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/8a10421aef955b1a.svg" alt="" /></div>
+              <span class="menu-row-label">热门视频</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/ef33eb55018fb305.svg" alt="" /></div>
+              <span class="menu-row-label">影视推荐</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <span class="menu-section-title">更多服务</span>
+          <div class="menu-list-box">
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/126f724258eb1d3c.svg" alt="" /></div>
+              <span class="menu-row-label">离线缓存</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/f07a1c5605f77e7f.svg" alt="" /></div>
+              <span class="menu-row-label">消息中心</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/48409910aae6c53c.svg" alt="" /></div>
+              <span class="menu-row-label">设置</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+            <div class="menu-row compact">
+              <div class="menu-icon-badge"><img src="./images/2637aa4a94214e41.svg" alt="" /></div>
+              <span class="menu-row-label">帮助与反馈</span>
+              <img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav" data-node-id="68:57">
+        <button type="button" class="nav-item" id="btn-68-58" data-node-id="68:58">
+          <span class="nav-icon"><img src="./images/488fa775a8608e2d.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-68-62" data-node-id="68:62">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </button>
+        <button type="button" class="nav-submit-btn" id="btn-68-67" data-node-id="68:67" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <button type="button" class="nav-item" id="btn-68-70" data-node-id="68:70">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </button>
+        <div class="nav-item is-active" data-node-id="68:75">
+          <span class="nav-icon"><img src="./images/10780fc7d2c38c44.svg" alt="" /></span>
+          <span>我的</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 74:2 My Favorite Folders ==================== -->
+    <section class="screen std-screen tint" id="screen-74-2" data-node-id="74:2" data-name="我的收藏夹 · My Favorite Folders">
+      <div class="std-nav" data-node-id="74:3">
+        <button type="button" class="std-nav-back" id="btn-74-120" data-node-id="74:120" aria-label="返回我的">
+          <img src="./images/d5f5e9e651185a3c.svg" alt="" />
+        </button>
+        <h2 class="std-nav-title">我的收藏夹</h2>
+      </div>
+
+      <div class="folders-body" data-node-id="74:4">
+        <div class="hero-summary-card">
+          <div style="flex:1;">
+            <p class="hero-summary-title">我的收藏</p>
+            <p class="hero-summary-sub">把想留住的视频收进收藏夹</p>
+          </div>
+          <div class="hero-summary-icon">
+            <img src="./images/fc023e66d5f65564.svg" alt="" />
+          </div>
+        </div>
+
+        <div>
+          <div class="folder-list-head">
+            <span class="folder-list-title">我创建的</span>
+            <span class="folder-list-count">3 个收藏夹</span>
+          </div>
+          <div class="folder-cards">
+            <button type="button" class="folder-card" id="btn-74-140" data-node-id="74:140">
+              <img class="folder-card-cover" src="./images/24dd2b2215507c89.png" alt="" />
+              <div class="folder-card-info">
+                <span class="folder-card-name">周末片单</span>
+                <span class="folder-card-count" id="folder-count-1" data-node-id="74:144">4 个视频</span>
+              </div>
+              <img style="width:20px;height:20px;" src="./images/18da0428fdcd728d.svg" alt="" />
+            </button>
+
+            <button type="button" class="folder-card" id="btn-74-147" data-node-id="74:147">
+              <img class="folder-card-cover" src="./images/37f7fd0f47ed5f6d.png" alt="" />
+              <div class="folder-card-info">
+                <span class="folder-card-name">设计灵感</span>
+                <span class="folder-card-count" id="folder-count-2" data-node-id="74:151">1 个视频</span>
+              </div>
+              <img style="width:20px;height:20px;" src="./images/18da0428fdcd728d.svg" alt="" />
+            </button>
+
+            <button type="button" class="folder-card" id="btn-74-154" data-node-id="74:154">
+              <img class="folder-card-cover" src="./images/1c3ffd337d0cd440.png" alt="" />
+              <div class="folder-card-info">
+                <span class="folder-card-name">城市漫步</span>
+                <span class="folder-card-count" id="folder-count-3" data-node-id="74:158">1 个视频</span>
+              </div>
+              <img style="width:20px;height:20px;" src="./images/18da0428fdcd728d.svg" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <div class="folder-tip-box">
+          <div class="folder-tip-icon"><img src="./images/9717bf6ce8e8edc9.svg" alt="" /></div>
+          <div>
+            <p class="menu-row-label" style="font-weight:700;">整理收藏</p>
+            <p class="submit-cover-sub">打开收藏夹，可批量移动或移除视频。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav" data-node-id="74:5">
+        <button type="button" class="nav-item" id="btn-74-6" data-node-id="74:6">
+          <span class="nav-icon"><img src="./images/488fa775a8608e2d.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-74-10" data-node-id="74:10">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </button>
+        <button type="button" class="nav-submit-btn" id="btn-74-15" data-node-id="74:15" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <button type="button" class="nav-item" id="btn-74-18" data-node-id="74:18">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </button>
+        <button type="button" class="nav-item is-active" id="btn-74-23" data-node-id="74:23">
+          <span class="nav-icon"><img src="./images/10780fc7d2c38c44.svg" alt="" /></span>
+          <span>我的</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 74:28 Favorite Management ==================== -->
+    <section class="screen std-screen tint" id="screen-74-28" data-node-id="74:28" data-name="收藏管理 · Favorite Management">
+      <div class="std-nav" data-node-id="74:29">
+        <button type="button" class="std-nav-back" id="btn-74-124" data-node-id="74:124" aria-label="返回收藏夹">
+          <img src="./images/d5f5e9e651185a3c.svg" alt="" />
+        </button>
+        <h2 class="std-nav-title">收藏管理</h2>
+        <button type="button" class="std-nav-right" id="btn-86-8" data-node-id="86:8" aria-label="移入回收站">
+          <img src="./images/5399cb423e469f88.svg" alt="" />
+        </button>
+      </div>
+
+      <div class="fm-body" data-node-id="74:30">
+        <div class="fm-current-folder">
+          <div class="fm-folder-badge"><img src="./images/4d74acfd83b2e7d3.svg" alt="" /></div>
+          <div>
+            <p class="fm-folder-title" id="fm-folder-title" data-node-id="74:173">周末片单</p>
+            <p class="fm-folder-count" id="fm-folder-count" data-node-id="74:174">4 个视频</p>
+          </div>
+        </div>
+
+        <p class="timeline-sub" style="margin:0;" data-node-id="74:175">勾选视频后，可批量移动或移除。</p>
+
+        <div class="fm-select-row">
+          <button type="button" class="fm-select-all-btn" id="btn-74-177" data-node-id="74:177">
+            <span class="fm-checkbox" id="fm-all-checkbox">
+              <img class="hidden" id="fm-all-check-icon" src="./images/001b03fdb5531469.svg" alt="" />
+            </span>
+            <span>全选</span>
+          </button>
+          <span class="fm-selected-label" id="fm-selected-count" data-node-id="74:183">已选 2 项</span>
+        </div>
+
+        <div class="fm-video-list" data-node-id="74:184">
+          <button type="button" class="fm-video-card is-selected" data-video-idx="0" data-node-id="74:185">
+            <span class="fm-checkbox is-checked"><img src="./images/001b03fdb5531469.svg" alt="" /></span>
+            <div class="fm-thumb"><img src="./images/24dd2b2215507c89.png" alt="" /><span class="fm-dur">12:34</span></div>
+            <div>
+              <p class="fm-video-title">为什么我们总在深夜想明白很多事？</p>
+              <p class="fm-video-author">思维实验室</p>
+            </div>
+          </button>
+
+          <button type="button" class="fm-video-card" data-video-idx="1" data-node-id="74:197">
+            <span class="fm-checkbox"><img class="hidden" src="./images/001b03fdb5531469.svg" alt="" /></span>
+            <div class="fm-thumb"><img src="./images/0d42e805f93f8230.png" alt="" /><span class="fm-dur">18:07</span></div>
+            <div>
+              <p class="fm-video-title">一口气看懂包豪斯设计</p>
+              <p class="fm-video-author">一页设计史</p>
+            </div>
+          </button>
+
+          <button type="button" class="fm-video-card is-selected" data-video-idx="2" data-node-id="74:209">
+            <span class="fm-checkbox is-checked"><img src="./images/001b03fdb5531469.svg" alt="" /></span>
+            <div class="fm-thumb"><img src="./images/296e1e6401c1ee23.png" alt="" /><span class="fm-dur">52:16</span></div>
+            <div>
+              <p class="fm-video-title">雨天爵士｜适合工作的下午</p>
+              <p class="fm-video-author">Blue Note</p>
+            </div>
+          </button>
+
+          <button type="button" class="fm-video-card" data-video-idx="3" data-node-id="74:221">
+            <span class="fm-checkbox"><img class="hidden" src="./images/001b03fdb5531469.svg" alt="" /></span>
+            <div class="fm-thumb"><img src="./images/2ebec150bb2e6de4.png" alt="" /><span class="fm-dur">24:42</span></div>
+            <div>
+              <p class="fm-video-title">东京散步：代官山到中目黑</p>
+              <p class="fm-video-author">City Walks</p>
+            </div>
+          </button>
+
+          <button type="button" class="fm-video-card hidden" data-video-idx="4" data-node-id="74:233">
+            <span class="fm-checkbox"><img class="hidden" src="./images/001b03fdb5531469.svg" alt="" /></span>
+            <div class="fm-thumb"><img src="./images/37f7fd0f47ed5f6d.png" alt="" /><span class="fm-dur">18:06</span></div>
+            <div>
+              <p class="fm-video-title">为什么好设计总是看起来很简单</p>
+              <p class="fm-video-author">一页设计史</p>
+            </div>
+          </button>
+
+          <button type="button" class="fm-video-card hidden" data-video-idx="5" data-node-id="74:245">
+            <span class="fm-checkbox"><img class="hidden" src="./images/001b03fdb5531469.svg" alt="" /></span>
+            <div class="fm-thumb"><img src="./images/1c3ffd337d0cd440.png" alt="" /><span class="fm-dur">24:15</span></div>
+            <div>
+              <p class="fm-video-title">没有旁白的京都清晨｜4K 漫步</p>
+              <p class="fm-video-author">Walk Slowly</p>
+            </div>
+          </button>
+
+          <div class="fm-empty-box hidden" id="fm-empty-state" data-node-id="74:257">
+            <img src="./images/bc4dde01edcc1f05.svg" alt="" />
+            <p class="menu-row-label" style="font-weight:700;flex:none;">还没有收藏视频</p>
+            <p class="submit-cover-sub">移动到此收藏夹的视频会显示在这里。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="fm-batch-bar">
+        <button type="button" class="fm-move-btn" id="btn-74-262" data-node-id="74:262">
+          <img src="./images/46f88e0753b61422.svg" alt="" />
+          <span>移动到</span>
+        </button>
+      </div>
+
+      <div class="bottom-nav" data-node-id="74:32">
+        <button type="button" class="nav-item" id="btn-74-33" data-node-id="74:33">
+          <span class="nav-icon"><img src="./images/488fa775a8608e2d.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-74-37" data-node-id="74:37">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </button>
+        <button type="button" class="nav-submit-btn" id="btn-74-42" data-node-id="74:42" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <button type="button" class="nav-item" id="btn-74-45" data-node-id="74:45">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </button>
+        <button type="button" class="nav-item is-active" id="btn-74-50" data-node-id="74:50">
+          <span class="nav-icon"><img src="./images/10780fc7d2c38c44.svg" alt="" /></span>
+          <span>我的</span>
+        </button>
+      </div>
+
+      <!-- Internal Move-to-Folder Dialog (74:270) -->
+      <div class="fm-dialog-layer hidden" id="fm-dialog-layer" data-node-id="74:270">
+        <button type="button" class="fm-dialog-backdrop" id="btn-74-271" data-node-id="74:271" aria-label="取消"></button>
+        <div class="fm-move-sheet" id="fm-move-sheet" data-node-id="74:272">
+          <p class="std-nav-title" style="position:static;text-align:left;">移动到收藏夹</p>
+          <p class="submit-cover-sub" style="font-size:13px;">选择目标收藏夹。</p>
+          <button type="button" class="fm-sheet-dest hidden" id="btn-74-275" data-dest-folder="1" data-node-id="74:275">周末片单</button>
+          <button type="button" class="fm-sheet-dest" id="btn-74-277" data-dest-folder="2" data-node-id="74:277">设计灵感</button>
+          <button type="button" class="fm-sheet-dest" id="btn-74-279" data-dest-folder="3" data-node-id="74:279">城市漫步</button>
+          <button type="button" class="fm-sheet-cancel" id="btn-74-281" data-node-id="74:281">取消</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 75:2 Messages ==================== -->
+    <section class="screen std-screen" id="screen-75-2" data-node-id="75:2" data-name="消息中心 · Messages">
+      <div class="std-nav" data-node-id="75:3">
+        <button type="button" class="std-nav-back" id="btn-75-5" data-node-id="75:5" aria-label="返回">
+          <img src="./images/d5f5e9e651185a3c.svg" alt="" />
+        </button>
+        <h2 class="std-nav-title">消息中心</h2>
+      </div>
+
+      <div class="msg-body" data-node-id="75:4">
+        <div class="hero-summary-card">
+          <div style="flex:1;">
+            <p class="hero-summary-title">互动消息</p>
+            <p class="hero-summary-sub">查看回复、点赞和新关注</p>
+          </div>
+          <div class="msg-envelope-badge">
+            <img src="./images/49c7bcfa797cf19b.svg" alt="" />
+          </div>
+        </div>
+
+        <div class="msg-section-head">
+          <span class="folder-list-title">最近互动</span>
+          <span class="msg-tag-pill">示例消息</span>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div class="msg-group-card">
+            <div class="msg-group-head">
+              <div class="msg-group-icon blue"><img src="./images/aa4868b66dd851ba.svg" alt="" /></div>
+              <span class="menu-section-title">回复与提及</span>
+            </div>
+            <div class="msg-divider"></div>
+            <div>
+              <div class="msg-row-top">
+                <span class="msg-row-title">纸飞机 回复了你的评论</span>
+                <span class="msg-row-time">10 分钟前</span>
+              </div>
+              <p class="msg-row-text">这个片段我也反复看了好几次。</p>
+            </div>
+            <div class="msg-divider"></div>
+            <div>
+              <div class="msg-row-top">
+                <span class="msg-row-title">南风 在评论中提到了你</span>
+                <span class="msg-row-time">今天</span>
+              </div>
+              <p class="msg-row-text">@林小岛 这段京都街景是你说的那条路吗？</p>
+            </div>
+          </div>
+
+          <div class="msg-group-card">
+            <div class="msg-group-head">
+              <div class="msg-group-icon pink"><img src="./images/a7df24b56eace5fd.svg" alt="" /></div>
+              <span class="menu-section-title">收到的赞</span>
+            </div>
+            <div class="msg-divider"></div>
+            <div>
+              <div class="msg-row-top">
+                <span class="msg-row-title">一颗橙子 点赞了你的评论</span>
+                <span class="msg-row-time">今天</span>
+              </div>
+              <p class="msg-row-text">来自《下班后的 3 小时，如何真正属于自己？》</p>
+            </div>
+          </div>
+
+          <div class="msg-group-card">
+            <div class="msg-group-head">
+              <div class="msg-group-icon green"><img src="./images/e388212a0e38f471.svg" alt="" /></div>
+              <span class="menu-section-title">新关注</span>
+            </div>
+            <div class="msg-divider"></div>
+            <div>
+              <div class="msg-row-top">
+                <span class="msg-row-title">山间来信 关注了你</span>
+                <span class="msg-row-time">昨天</span>
+              </div>
+              <p class="msg-row-text">你的关注者有了新成员</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 83:2 Follow ==================== -->
+    <section class="screen home-screen" id="screen-83-2" data-node-id="83:2" data-name="关注 · Follow">
+      <div class="home-header" data-node-id="83:3">
+        <button type="button" class="home-avatar-btn" id="btn-83-13" data-node-id="83:13" aria-label="打开个人中心">
+          <img src="./images/7be2275a8806518c.png" alt="用户头像" />
+        </button>
+        <button type="button" class="home-search-pill" id="btn-83-15" data-node-id="83:15">
+          <img src="./images/b21555e47df9f938.svg" alt="" />
+          <span>搜索视频或 UP 主</span>
+        </button>
+        <div class="home-header-actions">
+          <button type="button" class="home-header-icon" id="btn-83-5" data-node-id="83:5" aria-label="消息中心">
+            <img src="./images/e743ae2e739852a0.svg" alt="" />
+          </button>
+          <span class="home-header-icon"><img src="./images/bdd9c3e3be4d1689.svg" alt="" /></span>
+        </div>
+      </div>
+
+      <div class="feed-tabs" data-node-id="83:20">
+        <button type="button" class="feed-tab" id="btn-83-21" data-node-id="83:21">推荐</button>
+        <div class="feed-tab is-active" data-node-id="83:24">关注</div>
+        <button type="button" class="feed-tab" id="btn-83-26" data-node-id="83:26">热门</button>
+      </div>
+
+      <div class="feed-sub-body" data-node-id="83:28">
+        <div>
+          <h1 class="subfeed-h1">关注动态</h1>
+          <p class="subfeed-sub">你关注的 UP 主发布了新视频</p>
+        </div>
+
+        <button type="button" style="display:flex;flex-direction:column;gap:8px;width:100%;text-align:left;" id="btn-83-109" data-node-id="83:109">
+          <div class="creator-line">
+            <span class="creator-name">岛屿生活实验室</span>
+            <span class="badge-soft-blue">新投稿</span>
+          </div>
+          <div class="featured-thumb-box">
+            <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+            <span class="dur-pill-dark">12:48</span>
+          </div>
+          <div>
+            <p class="featured-video-title">下班后的 3 小时，如何真正属于自己？</p>
+            <p class="featured-video-meta">生活 · 最新投稿</p>
+          </div>
+        </button>
+
+        <div class="subfeed-divider"></div>
+
+        <div class="subfeed-list-head">
+          <span class="subfeed-list-title">更多更新</span>
+          <span class="subfeed-list-note">最新投稿</span>
+        </div>
+
+        <div>
+          <div class="subfeed-row">
+            <div class="subfeed-thumb">
+              <img src="./images/37f7fd0f47ed5f6d.png" alt="" />
+              <span class="dur-pill-dark sm">18:06</span>
+            </div>
+            <div style="flex:1;min-width:0;">
+              <p class="subfeed-row-title">为什么好设计总是看起来很简单</p>
+              <p class="subfeed-row-sub">一页设计史</p>
+              <p class="subfeed-row-tag">设计 · 新投稿</p>
+            </div>
+          </div>
+          <div class="subfeed-row">
+            <div class="subfeed-thumb">
+              <img src="./images/1c3ffd337d0cd440.png" alt="" />
+              <span class="dur-pill-dark sm">24:15</span>
+            </div>
+            <div style="flex:1;min-width:0;">
+              <p class="subfeed-row-title">没有旁白的京都清晨｜4K 漫步</p>
+              <p class="subfeed-row-sub">Walk Slowly</p>
+              <p class="subfeed-row-tag">旅行 · 新投稿</p>
+            </div>
+          </div>
+          <div class="subfeed-row">
+            <div class="subfeed-thumb">
+              <img src="./images/5219a1ba28b5d847.png" alt="" />
+              <span class="dur-pill-dark sm">09:32</span>
+            </div>
+            <div style="flex:1;min-width:0;">
+              <p class="subfeed-row-title">停止内耗：把注意力还给小事</p>
+              <p class="subfeed-row-sub">简单心理</p>
+              <p class="subfeed-row-tag">知识 · 新投稿</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav" data-node-id="83:29">
+        <button type="button" class="nav-item is-active" id="btn-83-30" data-node-id="83:30">
+          <span class="nav-icon"><img src="./images/d62fc8f843e5cf20.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <div class="nav-item" data-node-id="83:34">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </div>
+        <button type="button" class="nav-submit-btn" id="btn-83-39" data-node-id="83:39" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <div class="nav-item" data-node-id="83:42">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </div>
+        <div class="nav-item" data-node-id="83:47">
+          <span class="nav-icon"><img src="./images/163329362f6aecfb.svg" alt="" /></span>
+          <span>我的</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 83:52 Trending ==================== -->
+    <section class="screen home-screen" id="screen-83-52" data-node-id="83:52" data-name="热门 · Trending">
+      <div class="home-header" data-node-id="83:53">
+        <button type="button" class="home-avatar-btn" id="btn-83-63" data-node-id="83:63" aria-label="打开个人中心">
+          <img src="./images/7be2275a8806518c.png" alt="用户头像" />
+        </button>
+        <button type="button" class="home-search-pill" id="btn-83-65" data-node-id="83:65">
+          <img src="./images/b21555e47df9f938.svg" alt="" />
+          <span>搜索视频或 UP 主</span>
+        </button>
+        <div class="home-header-actions">
+          <button type="button" class="home-header-icon" id="btn-83-55" data-node-id="83:55" aria-label="消息中心">
+            <img src="./images/e743ae2e739852a0.svg" alt="" />
+          </button>
+          <span class="home-header-icon"><img src="./images/bdd9c3e3be4d1689.svg" alt="" /></span>
+        </div>
+      </div>
+
+      <div class="feed-tabs" data-node-id="83:70">
+        <button type="button" class="feed-tab" id="btn-83-71" data-node-id="83:71">推荐</button>
+        <button type="button" class="feed-tab" id="btn-83-74" data-node-id="83:74">关注</button>
+        <div class="feed-tab is-active" data-node-id="83:76">热门</div>
+      </div>
+
+      <div class="feed-sub-body" data-node-id="83:78">
+        <div>
+          <div class="subfeed-list-head">
+            <h1 class="subfeed-h1">热门榜</h1>
+            <span class="badge-soft-blue">热门推荐</span>
+          </div>
+          <p class="subfeed-sub">看看大家都在看什么</p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:8px;width:100%;">
+          <div class="featured-thumb-box lg">
+            <img src="./images/1c3ffd337d0cd440.png" alt="" />
+            <span class="rank-top-badge">01  /  热门榜首</span>
+            <span class="dur-pill-dark">24:15</span>
+          </div>
+          <div>
+            <p class="featured-video-title">没有旁白的京都清晨｜4K 漫步</p>
+            <p class="featured-video-meta">Walk Slowly · 46.8万播放</p>
+          </div>
+        </div>
+
+        <div class="subfeed-divider"></div>
+
+        <div class="subfeed-list-head">
+          <span class="subfeed-list-title">更多热门视频</span>
+          <span class="subfeed-list-note">按热度排序</span>
+        </div>
+
+        <div>
+          <div class="subfeed-row">
+            <span class="rank-num-col">02</span>
+            <div class="subfeed-thumb ranked">
+              <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+              <span class="dur-pill-dark sm">12:48</span>
+            </div>
+            <div style="flex:1;min-width:0;">
+              <p class="subfeed-row-title">下班后的 3 小时，如何真正属于自己？</p>
+              <p class="subfeed-row-sub">岛屿生活实验室 · 46.8万播放</p>
+            </div>
+          </div>
+          <div class="subfeed-row">
+            <span class="rank-num-col">03</span>
+            <div class="subfeed-thumb ranked">
+              <img src="./images/37f7fd0f47ed5f6d.png" alt="" />
+              <span class="dur-pill-dark sm">18:06</span>
+            </div>
+            <div style="flex:1;min-width:0;">
+              <p class="subfeed-row-title">为什么好设计总是看起来很简单</p>
+              <p class="subfeed-row-sub">一页设计史 · 46.8万播放</p>
+            </div>
+          </div>
+          <div class="subfeed-row">
+            <span class="rank-num-col">04</span>
+            <div class="subfeed-thumb ranked">
+              <img src="./images/5219a1ba28b5d847.png" alt="" />
+              <span class="dur-pill-dark sm">09:32</span>
+            </div>
+            <div style="flex:1;min-width:0;">
+              <p class="subfeed-row-title">停止内耗：把注意力还给小事</p>
+              <p class="subfeed-row-sub">简单心理 · 46.8万播放</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav" data-node-id="83:79">
+        <button type="button" class="nav-item is-active" id="btn-83-80" data-node-id="83:80">
+          <span class="nav-icon"><img src="./images/d62fc8f843e5cf20.svg" alt="" /></span>
+          <span>首页</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-83-84" data-node-id="83:84">
+          <span class="nav-icon"><img src="./images/17e83d8c10c29841.svg" alt="" /></span>
+          <span>动态</span>
+        </button>
+        <button type="button" class="nav-submit-btn" id="btn-83-89" data-node-id="83:89" aria-label="投稿">
+          <img src="./images/beff6d351370935d.svg" alt="" />
+        </button>
+        <button type="button" class="nav-item" id="btn-83-92" data-node-id="83:92">
+          <span class="nav-icon"><img src="./images/c3bc5f7b5d77b2f0.svg" alt="" /></span>
+          <span>发现</span>
+        </button>
+        <button type="button" class="nav-item" id="btn-83-97" data-node-id="83:97">
+          <span class="nav-icon"><img src="./images/163329362f6aecfb.svg" alt="" /></span>
+          <span>我的</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 107:2 Search ==================== -->
+    <section class="screen std-screen" id="screen-107-2" data-node-id="107:2" data-name="搜索 · Search">
+      <div class="search-nav" data-node-id="107:3">
+        <button type="button" class="search-nav-back" id="btn-107-4" data-node-id="107:4" aria-label="返回">
+          <img src="./images/d5f5e9e651185a3c.svg" alt="" />
+        </button>
+        <button type="button" class="search-nav-input" id="btn-107-7" data-node-id="107:7">
+          <img src="./images/04405fedf7b9d5a9.svg" alt="" />
+          <span>搜索视频或 UP 主</span>
+        </button>
+      </div>
+
+      <div class="search-body" data-node-id="107:11">
+        <div>
+          <h2 class="search-sec-title">搜索历史</h2>
+          <div class="search-topics">
+            <div class="search-topic-row">
+              <span class="search-chip">专注力</span>
+              <span class="search-chip">设计灵感</span>
+              <span class="search-chip">纪录片</span>
+            </div>
+            <div class="search-topic-row">
+              <span class="search-chip">城市漫步</span>
+              <span class="search-chip">效率工具</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="search-sec-title">搜索发现</h2>
+          <div class="search-topics">
+            <div class="search-topic-row">
+              <span class="search-chip blue">周末散步路线</span>
+              <span class="search-chip blue">下班后的 3 小时</span>
+            </div>
+            <div class="search-topic-row">
+              <span class="search-chip blue">居家办公好物</span>
+              <span class="search-chip blue">旅行 Vlog</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hot-search-card">
+          <div class="hot-search-head">
+            <h2 class="hot-search-title">哔哩哔哩热搜</h2>
+            <span class="hot-search-badge">示例榜单</span>
+          </div>
+          <div>
+            <div class="hot-search-row"><span class="hot-search-rank r1">1</span><span>下班后的 3 小时</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank r2">2</span><span>为什么好设计看起来很简单</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank r3">3</span><span>京郊清晨 4K 漫步</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">4</span><span>年轻人的独居生活</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">5</span><span>剪辑入门实用技巧</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">6</span><span>城市里的周末去处</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">7</span><span>完结动画补番指南</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">8</span><span>天文纪录片推荐</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">9</span><span>提高专注力的方法</span></div>
+            <div class="hot-search-row"><span class="hot-search-rank">10</span><span>自制咖啡入门</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OVERLAYS ==================== -->
+
+    <!-- 20:220 快捷菜单 -->
+    <div class="overlay" id="overlay-20-220" data-node-id="20:220" data-name="快捷菜单">
+      <button type="button" class="sheet-backdrop" data-close-overlay="20:220" data-node-id="20:221" aria-label="关闭"></button>
+      <div class="sheet-panel" style="height:434px;">
+        <div class="sheet-grabber"></div>
+        <h2 class="sheet-title">快捷菜单</h2>
+        <p class="sheet-sub">左右滑动查看功能 · 点击空白处关闭</p>
+        <button type="button" class="sheet-close-btn" data-close-overlay="20:220" data-node-id="20:226">×</button>
+
+        <div class="sheet-tabs-3" style="top:88px;">
+          <button type="button" class="sheet-tab-btn" data-scroll-target="card-20-229" data-node-id="20:259">
+            <img src="./images/e43d47164681059c.svg" alt="" /><span>播放</span>
+          </button>
+          <button type="button" class="sheet-tab-btn" data-scroll-target="card-20-232" data-node-id="20:261">
+            <img src="./images/42ec1111f302ea45.svg" alt="" /><span>收藏</span>
+          </button>
+          <button type="button" class="sheet-tab-btn" data-scroll-target="card-20-235" data-node-id="20:263">
+            <img src="./images/14f1d9461400e26f.svg" alt="" /><span>推荐</span>
+          </button>
+        </div>
+
+        <div class="carousel-track" style="top:137px;height:224px;" data-node-id="20:228">
+          <div class="carousel-card" id="card-20-229" style="height:224px;" data-node-id="20:229">
+            <span class="card-kicker">01  /  播放</span>
+            <span class="card-heading">沉浸播放</span>
+            <img class="card-thumb-wide" src="./images/d4abed1e93f5e0d2.png" alt="" />
+            <button type="button" class="card-primary-btn" id="btn-20-253" data-node-id="20:253">进入沉浸播放</button>
+          </div>
+          <div class="carousel-card" id="card-20-232" style="height:224px;" data-node-id="20:232">
+            <span class="card-kicker">02  /  收藏</span>
+            <span class="card-heading">收藏管理</span>
+            <p class="card-desc">继续管理稍后再看的视频。</p>
+            <button type="button" class="card-primary-btn" id="btn-20-255" data-node-id="20:255">进入收藏管理</button>
+          </div>
+          <div class="carousel-card" id="card-20-235" style="height:224px;" data-node-id="20:235">
+            <span class="card-kicker">03  /  发现</span>
+            <span class="card-heading">轻量推荐</span>
+            <p class="card-desc">按主题挑选想看的视频。</p>
+            <div class="spot-artwork" style="right:14px;top:67px;">
+              <img class="spot-rear" src="./images/146cedb0d23c7c5a.svg" alt="" />
+              <img class="spot-front" src="./images/16c02287f1735d4e.svg" alt="" />
+              <img class="spot-sparkle" src="./images/7953c622e56ee898.svg" alt="" />
+            </div>
+            <button type="button" class="card-primary-btn" id="btn-20-257" data-node-id="20:257">进入轻量推荐</button>
+          </div>
+        </div>
+
+        <p class="sheet-footer-note" style="top:385px;">左右滑动还可以返回上一张卡片</p>
+      </div>
+    </div>
+
+    <!-- 20:266 搜索与筛选 -->
+    <div class="overlay" id="overlay-20-266" data-node-id="20:266" data-name="搜索与筛选">
+      <button type="button" class="sheet-backdrop" data-close-overlay="20:266" data-node-id="20:267" aria-label="关闭"></button>
+      <div class="sheet-panel" style="height:491px;">
+        <div class="sheet-grabber"></div>
+        <h2 class="sheet-title">搜索视频</h2>
+        <p class="sheet-sub">输入关键词，或从示例开始 · 支持左右滑动</p>
+        <button type="button" class="sheet-close-btn" data-close-overlay="20:266" data-node-id="20:272">×</button>
+
+        <div class="sheet-tabs-3" style="top:94px;">
+          <button type="button" class="sheet-tab-btn plain" data-scroll-target="card-20-275" data-node-id="20:287">搜索</button>
+          <button type="button" class="sheet-tab-btn plain" data-scroll-target="card-20-278" data-node-id="20:289">结果</button>
+          <button type="button" class="sheet-tab-btn plain" data-scroll-target="card-20-281" data-node-id="20:291">筛选</button>
+        </div>
+
+        <div class="carousel-track" style="top:139px;height:278px;" data-node-id="20:274">
+          <div class="carousel-card" id="card-20-275" style="height:278px;" data-node-id="20:275">
+            <span class="card-kicker">01  /  搜索</span>
+            <span class="card-heading">输入关键词</span>
+            <span class="sf-field-label">关键词</span>
+            <div class="sf-input-box">视频标题或 UP 主</div>
+            <p class="sf-hint">试试下方示例关键词。</p>
+            <div class="sf-btn-pair">
+              <button type="button" class="btn-try" data-scroll-target="card-20-278" data-node-id="20:297">试用“专注力”</button>
+              <button type="button" class="btn-go" id="btn-20-299" data-node-id="20:299">搜索</button>
+            </div>
+          </div>
+
+          <div class="carousel-card" id="card-20-278" style="height:278px;" data-node-id="20:278">
+            <span class="card-kicker">02  /  结果</span>
+            <span class="card-heading">“专注力” 的搜索结果</span>
+            <span class="sf-result-count">示例结果  ·  1 条</span>
+            <div class="sf-result-item">
+              <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+              <div>
+                <p class="sf-result-title">专注力是如何被<br />慢慢偷走的？</p>
+                <p class="sf-result-meta">岛屿生活实验室 · 46.8万播放</p>
+              </div>
+            </div>
+            <button type="button" class="card-soft-btn" style="margin-top:auto;" data-scroll-target="card-20-281" data-node-id="20:305">调整筛选</button>
+          </div>
+
+          <div class="carousel-card" id="card-20-281" style="height:278px;" data-node-id="20:281">
+            <span class="card-kicker">03  /  筛选</span>
+            <span class="card-heading">筛选结果</span>
+            <span class="sf-field-label" style="font-size:15px;">发布时间</span>
+            <div class="sf-filter-pill">今天</div>
+            <p class="sf-hint">仅显示当天发布的视频。</p>
+            <button type="button" class="card-primary-btn" style="height:39px;" data-scroll-target="card-20-284" data-node-id="20:317">应用筛选</button>
+          </div>
+
+          <div class="carousel-card" id="card-20-284" style="height:278px;" data-node-id="20:284">
+            <span class="card-kicker">04  /  已筛选</span>
+            <span class="card-heading">“专注力” 的搜索结果</span>
+            <span class="sf-result-count">示例结果  ·  1 条  ·  今天</span>
+            <div class="sf-result-item">
+              <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+              <div>
+                <p class="sf-result-title">专注力是如何被<br />慢慢偷走的？</p>
+                <p class="sf-result-meta">岛屿生活实验室 · 46.8万播放</p>
+              </div>
+            </div>
+            <button type="button" class="card-soft-btn" style="margin-top:auto;" data-scroll-target="card-20-278" data-node-id="20:311">清除筛选</button>
+          </div>
+        </div>
+
+        <p class="sheet-footer-note" style="top:439px;">示例关键词和筛选用于演示搜索流程。</p>
+      </div>
+    </div>
+
+    <!-- 20:320 搜索提示 -->
+    <div class="overlay" id="overlay-20-320" data-node-id="20:320" data-name="搜索提示">
+      <button type="button" class="sheet-backdrop" data-close-overlay="20:320" data-node-id="20:321" aria-label="关闭"></button>
+      <div class="sheet-panel" style="height:421px;">
+        <div class="sheet-grabber"></div>
+        <h2 class="sheet-title">请输入搜索关键词</h2>
+        <p class="sheet-sub">左右滑动查看错误原因与解决方法</p>
+        <button type="button" class="sheet-close-btn" data-close-overlay="20:320" data-node-id="20:326">×</button>
+
+        <div class="sheet-tabs-2-left">
+          <button type="button" class="sheet-pill-sm" data-scroll-target="card-20-328" data-node-id="20:497">错误原因</button>
+          <button type="button" class="sheet-pill-sm" data-scroll-target="card-20-492" data-node-id="20:499">解决方法</button>
+        </div>
+
+        <div class="carousel-track" style="top:138px;height:145px;" data-node-id="20:491">
+          <div class="err-card" id="card-20-328" data-node-id="20:328">
+            <div class="err-badge">!</div>
+            <p class="err-title">关键词不能为空</p>
+            <div class="err-input">视频标题或 UP 主</div>
+            <p class="err-hint">输入视频标题或 UP 主名称后再试。</p>
+          </div>
+          <div class="fix-card" id="card-20-492" data-node-id="20:492">
+            <p class="fix-title">解决方法</p>
+            <p class="fix-sub">返回搜索后，可用视频标题或 UP 主名称。</p>
+            <div class="fix-example">示例关键词：专注力</div>
+          </div>
+        </div>
+
+        <button type="button" class="back-search-full-btn" id="btn-20-335" data-node-id="20:335">返回搜索</button>
+      </div>
+    </div>
+
+    <!-- 20:337 观看时间线 -->
+    <div class="overlay" id="overlay-20-337" data-node-id="20:337" data-name="观看时间线">
+      <button type="button" class="sheet-backdrop" data-close-overlay="20:337" data-node-id="20:338" aria-label="关闭"></button>
+      <div class="sheet-panel" style="height:443px;">
+        <div class="sheet-grabber"></div>
+        <h2 class="sheet-title">观看时间线</h2>
+        <p class="sheet-sub">按时段查看 · 左右滑动切换</p>
+        <button type="button" class="sheet-close-btn" data-close-overlay="20:337" data-node-id="20:343">×</button>
+
+        <div class="carousel-track" style="top:137px;height:229px;" data-node-id="20:345">
+          <div class="carousel-card" style="height:229px;" data-node-id="20:354">
+            <span class="card-kicker">01  /  观看记录</span>
+            <span class="card-heading">今天</span>
+            <div class="tl-video-row">
+              <img src="./images/d4abed1e93f5e0d2.png" alt="" />
+              <div>
+                <p class="tl-video-title">继续观看 · 04:21</p>
+                <p class="tl-video-sub">为什么我们总在深夜<br />想明白很多事？</p>
+              </div>
+            </div>
+            <button type="button" class="card-primary-btn tall" id="btn-20-369" data-node-id="20:369">前往播放</button>
+          </div>
+          <div class="carousel-card" style="height:229px;" data-node-id="20:357">
+            <span class="card-kicker">02  /  观看记录</span>
+            <span class="card-heading">本周</span>
+            <p class="tl-video-title" style="margin-top:16px;">暂无此时段的示例记录</p>
+            <p class="tl-video-sub" style="margin-top:12px;">切换到「今天」查看现有观看进度。</p>
+          </div>
+          <div class="carousel-card" style="height:229px;" data-node-id="20:360">
+            <span class="card-kicker">03  /  观看记录</span>
+            <span class="card-heading">本月</span>
+            <p class="tl-video-title" style="margin-top:16px;">暂无此时段的示例记录</p>
+            <p class="tl-video-sub" style="margin-top:12px;">切换到「今天」查看现有观看进度。</p>
+          </div>
+          <div class="carousel-card" style="height:229px;" data-node-id="20:363">
+            <span class="card-kicker">04  /  观看记录</span>
+            <span class="card-heading">今年</span>
+            <p class="tl-video-title" style="margin-top:16px;">暂无此时段的示例记录</p>
+            <p class="tl-video-sub" style="margin-top:12px;">切换到「今天」查看现有观看进度。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 20:377 播放提示 -->
+    <div class="overlay" id="overlay-20-377" data-node-id="20:377" data-name="播放提示">
+      <button type="button" class="sheet-backdrop" data-close-overlay="20:377" data-node-id="20:378" aria-label="关闭"></button>
+      <div class="sheet-panel" style="height:441px;">
+        <div class="sheet-grabber"></div>
+        <h2 class="sheet-title">播放提示</h2>
+        <p class="sheet-sub">当前视频 · 优先显示与你相关的反馈</p>
+        <button type="button" class="sheet-close-btn" data-close-overlay="20:377" data-node-id="20:383">×</button>
+
+        <div class="sheet-tabs-2">
+          <button type="button" class="sheet-tab-btn plain" data-scroll-target="card-20-386" data-node-id="20:392">弹幕</button>
+          <button type="button" class="sheet-tab-btn plain" data-scroll-target="card-20-389" data-node-id="20:394">进度</button>
+        </div>
+
+        <div class="carousel-track" style="top:136px;height:228px;" data-node-id="20:385">
+          <div class="carousel-card" id="card-20-386" style="height:228px;" data-node-id="20:386">
+            <span class="card-kicker">01  /  弹幕</span>
+            <span class="card-heading">智能防挡已开启</span>
+            <p class="card-desc">已减少 72% 画面遮挡。</p>
+            <button type="button" class="card-primary-btn tall" data-close-overlay="20:377" data-node-id="20:398">知道了</button>
+          </div>
+          <div class="carousel-card" id="card-20-389" style="height:228px;" data-node-id="20:389">
+            <span class="card-kicker">02  /  进度</span>
+            <span class="card-heading">已跳转至 06:42</span>
+            <p class="card-desc">上一处观看位置为 04:12。</p>
+            <button type="button" class="card-primary-btn tall" data-close-overlay="20:377" data-node-id="20:400">知道了</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 60:2 个人侧边菜单 · Profile drawer -->
+    <div class="overlay" id="overlay-60-2" data-node-id="60:2" data-name="个人侧边菜单 · Profile drawer">
+      <button type="button" class="sheet-backdrop" data-close-overlay="60:2" data-node-id="60:3" aria-label="关闭个人侧边菜单"></button>
+      <div class="drawer-panel-left" data-node-id="60:4">
+        <div class="profile-card">
+          <span class="profile-kicker">个人中心</span>
+          <div class="profile-user-row">
+            <img class="profile-avatar-lg" src="./images/6ee83c5c7bbe6ba0.png" alt="林小岛" />
+            <div>
+              <p class="profile-name">林小岛</p>
+              <p class="profile-sub">示例账号</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <span class="menu-section-title">常用功能</span>
+          <div class="menu-list-box">
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/104ae29eece3734b.svg" alt="" /></div><span class="menu-row-label">观看历史</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/57c7b547e452e2a9.svg" alt="" /></div><span class="menu-row-label">我的收藏</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/d225c9d230c29164.svg" alt="" /></div><span class="menu-row-label">稍后再看</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <span class="menu-section-title">推荐服务</span>
+          <div class="menu-list-box">
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/83f813280db9ab77.svg" alt="" /></div><span class="menu-row-label">发现好内容</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/8a10421aef955b1a.svg" alt="" /></div><span class="menu-row-label">热门视频</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/ef33eb55018fb305.svg" alt="" /></div><span class="menu-row-label">影视推荐</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <span class="menu-section-title">更多服务</span>
+          <div class="menu-list-box">
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/126f724258eb1d3c.svg" alt="" /></div><span class="menu-row-label">离线缓存</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/f07a1c5605f77e7f.svg" alt="" /></div><span class="menu-row-label">消息中心</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/48409910aae6c53c.svg" alt="" /></div><span class="menu-row-label">设置</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+            <div class="menu-row"><div class="menu-icon-badge"><img src="./images/2637aa4a94214e41.svg" alt="" /></div><span class="menu-row-label">帮助与反馈</span><img class="menu-chevron" src="./images/0225ca7a834d20bb.svg" alt="" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 76:2 Category side panel -->
+    <div class="overlay" id="overlay-76-2" data-node-id="76:2" data-name="Category side panel">
+      <button type="button" class="sheet-backdrop" id="btn-76-3" data-node-id="76:3" aria-label="关闭频道导航"></button>
+      <div class="drawer-panel-right" data-node-id="76:4">
+        <div class="cat-header">
+          <div>
+            <h2 class="cat-title">频道导航</h2>
+            <p class="cat-sub">按兴趣探索内容</p>
+          </div>
+          <button type="button" class="cat-close-btn" id="btn-76-11" data-node-id="76:11" aria-label="关闭">
+            <img src="./images/374bfbcf150840a6.svg" alt="" />
+          </button>
+        </div>
+
+        <div class="quick-access-box">
+          <div class="qa-heading-row">
+            <span class="qa-title">快捷访问</span>
+            <button type="button" class="qa-edit-btn" id="btn-76-21" data-node-id="76:21">
+              <img src="./images/48ce9565c41a295b.svg" alt="" /><span>编辑</span>
+            </button>
+            <button type="button" class="qa-edit-btn hidden" id="btn-76-25" data-node-id="76:25">
+              <img src="./images/d2f7ce10daf75907.svg" alt="" /><span>完成</span>
+            </button>
+          </div>
+
+          <div class="qa-shortcuts-row" id="qa-viewing-row" data-node-id="76:31">
+            <div class="qa-chip" data-pin-view="Anime"><img class="qa-icon" src="./images/7f811a575af8fd66.svg" alt="" /><span>Anime</span></div>
+            <div class="qa-chip" data-pin-view="Game"><img class="qa-icon" src="./images/c0afd7459aee279e.svg" alt="" /><span>Game</span></div>
+            <div class="qa-chip" data-pin-view="Music"><img class="qa-icon" src="./images/20154a1c930b4894.svg" alt="" /><span>Music</span></div>
+            <div class="qa-chip hidden" data-pin-view="Knowledge"><img class="qa-icon" src="./images/c969076121825d98.svg" alt="" /><span>Knowledge</span></div>
+            <span class="qa-empty-msg hidden" id="qa-empty-msg">暂无快捷频道，点击编辑添加</span>
+          </div>
+
+          <div class="qa-shortcuts-row hidden" id="qa-editing-row" data-node-id="76:32">
+            <button type="button" class="qa-chip" data-toggle-shortcut="Anime" data-node-id="76:49">
+              <img class="qa-icon" src="./images/7f811a575af8fd66.svg" alt="" /><span>Anime</span>
+              <img class="qa-pin-badge" data-badge="Anime" src="./images/d6b23cc1ffebf229.svg" alt="" />
+            </button>
+            <button type="button" class="qa-chip" data-toggle-shortcut="Game" data-node-id="76:64">
+              <img class="qa-icon" src="./images/c0afd7459aee279e.svg" alt="" /><span>Game</span>
+              <img class="qa-pin-badge" data-badge="Game" src="./images/e71f054f684d044f.svg" alt="" />
+            </button>
+            <button type="button" class="qa-chip" data-toggle-shortcut="Music" data-node-id="76:78">
+              <img class="qa-icon" src="./images/20154a1c930b4894.svg" alt="" /><span>Music</span>
+              <img class="qa-pin-badge" data-badge="Music" src="./images/a6eb27a8d9554938.svg" alt="" />
+            </button>
+            <button type="button" class="qa-chip" data-toggle-shortcut="Knowledge" data-node-id="76:92">
+              <img class="qa-icon" src="./images/c969076121825d98.svg" alt="" /><span>Knowledge</span>
+              <img class="qa-pin-badge" data-badge="Knowledge" src="./images/54537a735162ed0d.svg" alt="" />
+            </button>
+          </div>
+
+          <p class="qa-hint" id="qa-hint-viewing">常用频道，可随时编辑</p>
+          <p class="qa-hint hidden" id="qa-hint-editing">点选频道，添加或移除快捷访问</p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:7px;flex:1;overflow:hidden;">
+          <div class="all-categories-head">
+            <span class="all-categories-title">全部分类</span>
+            <span class="all-categories-count">28 个频道</span>
+          </div>
+          <div class="cat-divider"></div>
+          <div class="cat-grid">
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/8153595f58db6e46.svg" alt="" /></div><span class="cat-cell-label">Anime</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/c02607b18c64fc41.svg" alt="" /></div><span class="cat-cell-label">Original</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/c75fb5bf125c3d65.svg" alt="" /></div><span class="cat-cell-label">Documentary</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/db9d8b8e2822cec0.svg" alt="" /></div><span class="cat-cell-label">Movie</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/c9f0f621eda21576.svg" alt="" /></div><span class="cat-cell-label">TV drama</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/61f8577e96900eb6.svg" alt="" /></div><span class="cat-cell-label">Variety</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/cc48a2ac19a7f8ac.svg" alt="" /></div><span class="cat-cell-label">Film</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/d8b7cca53c503ade.svg" alt="" /></div><span class="cat-cell-label">Entertainment</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/aa500ad38a244539.svg" alt="" /></div><span class="cat-cell-label">Music</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/3d6edf73b7f3184b.svg" alt="" /></div><span class="cat-cell-label">Dance</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/685131827af7e6cc.svg" alt="" /></div><span class="cat-cell-label">Animation</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/c262231b16704a9c.svg" alt="" /></div><span class="cat-cell-label">Painting</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/f36d56e986eac4a8.svg" alt="" /></div><span class="cat-cell-label">MAD</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/878239be1093a0e7.svg" alt="" /></div><span class="cat-cell-label">Game</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/e30584cd2c729c3d.svg" alt="" /></div><span class="cat-cell-label">Information</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/d861077050309b24.svg" alt="" /></div><span class="cat-cell-label">Knowledge</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/83c19be34df74c63.svg" alt="" /></div><span class="cat-cell-label">AI</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/f519f93c7e8dd798.svg" alt="" /></div><span class="cat-cell-label">Tech</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/c8e4f930a6620d6a.svg" alt="" /></div><span class="cat-cell-label">Car</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/c6cd9383c0b386a9.svg" alt="" /></div><span class="cat-cell-label">Fashion</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/7801c16c54eef4b9.svg" alt="" /></div><span class="cat-cell-label">Home</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/3d08d81b89436e3a.svg" alt="" /></div><span class="cat-cell-label">Outdoor</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/25b71a977f69790a.svg" alt="" /></div><span class="cat-cell-label">Fitness</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/d20a3af7b3b3d912.svg" alt="" /></div><span class="cat-cell-label">Sports</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/eb7c1b4c3f6168a3.svg" alt="" /></div><span class="cat-cell-label">Craft</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/2a17e5e17c37bdad.svg" alt="" /></div><span class="cat-cell-label">Food</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/a62f9dc1e1db7007.svg" alt="" /></div><span class="cat-cell-label">Short clips</span></div>
+            <div class="cat-cell"><div class="cat-glyph-bg"><img src="./images/96e37cb1e958c23b.svg" alt="" /></div><span class="cat-cell-label">Travel</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 85:2 Recommendation actions -->
+    <div class="overlay" id="overlay-85-2" data-node-id="85:2" data-name="Recommendation actions">
+      <button type="button" class="sheet-backdrop" data-close-overlay="85:2" data-node-id="85:3" aria-label="关闭"></button>
+      <div class="rec-sheet" data-node-id="85:4">
+        <div class="rec-grabber"></div>
+        <div class="rec-heading">
+          <h2>推荐设置</h2>
+          <p>调整此视频的推荐反馈</p>
+        </div>
+        <button type="button" class="rec-action-btn" id="btn-85-9" data-node-id="85:9">
+          <div class="rec-action-icon"><img src="./images/3477c0c584ce8289.svg" alt="" /></div>
+          <div style="flex:1;">
+            <p class="menu-row-label" style="font-weight:700;font-size:15px;">减少相似内容</p>
+            <p class="submit-cover-sub">少推荐与此视频相似的内容</p>
+          </div>
+          <img style="width:16px;height:16px;" src="./images/b8f593ac00810a52.svg" alt="" />
+        </button>
+        <button type="button" class="rec-cancel-btn" data-close-overlay="85:2" data-node-id="85:18">取消</button>
+      </div>
+    </div>
+
+    <!-- 86:2 Move to Trash Confirmation -->
+    <div class="overlay" id="overlay-86-2" data-node-id="86:2" data-name="移入回收站确认 · Move to Trash">
+      <button type="button" class="trash-backdrop" data-close-overlay="86:2" data-node-id="86:3" aria-label="关闭"></button>
+      <div class="trash-dialog-wrap">
+        <div class="trash-card" data-node-id="91:2">
+          <div class="trash-card-body">
+            <h2 class="trash-title">移入回收站？</h2>
+            <p class="trash-desc">所选视频将从当前收藏夹移入回收站。</p>
+            <p class="trash-selected" id="trash-selected-count" data-node-id="86:17">已选 2 项</p>
+          </div>
+          <div class="trash-actions">
+            <button type="button" class="trash-action-btn" data-close-overlay="86:2" data-node-id="86:19">No</button>
+            <button type="button" class="trash-action-btn" id="btn-86-21" data-node-id="86:21">Yes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    (function () {
+      const SCREEN_MAP = {
+        '1:2': 'screen-1-2',
+        '7:2': 'screen-7-2',
+        '8:2': 'screen-8-2',
+        '67:2': 'screen-67-2',
+        '68:2': 'screen-68-2',
+        '68:28': 'screen-68-28',
+        '68:54': 'screen-68-54',
+        '74:2': 'screen-74-2',
+        '74:28': 'screen-74-28',
+        '75:2': 'screen-75-2',
+        '83:2': 'screen-83-2',
+        '83:52': 'screen-83-52',
+        '107:2': 'screen-107-2'
+      };
+
+      const OVERLAY_MAP = {
+        '20:220': 'overlay-20-220',
+        '20:266': 'overlay-20-266',
+        '20:320': 'overlay-20-320',
+        '20:337': 'overlay-20-337',
+        '20:377': 'overlay-20-377',
+        '60:2': 'overlay-60-2',
+        '76:2': 'overlay-76-2',
+        '85:2': 'overlay-85-2',
+        '86:2': 'overlay-86-2'
+      };
+
+      let currentScreen = '1:2';
+      const historyStack = [];
+      let activeOverlay = null;
+
+      /* ==================== State Variables ==================== */
+      const recState = {
+        showOriginal: true,
+        reduced: false
+      };
+
+      const catState = {
+        editing: false,
+        pinned: { Anime: true, Game: true, Music: true, Knowledge: false }
+      };
+
+      const favState = {
+        activeFolder: 1,
+        folderNames: { 1: '周末片单', 2: '设计灵感', 3: '城市漫步' },
+        folderCounts: { 1: 4, 2: 1, 3: 1 },
+        videoFolders: [1, 1, 1, 1, 2, 3],
+        videoChecked: [true, false, true, false, false, false],
+        dialogOpen: false
+      };
+
+      /* ==================== Navigation & Overlay Engine ==================== */
+      function clearAnimClasses(el) {
+        el.classList.remove(
+          'anim-push-left-in',
+          'anim-push-right-in',
+          'anim-dissolve-in',
+          'anim-smart-in',
+          'anim-move-left-in',
+          'anim-move-right-in',
+          'anim-move-top-in'
+        );
+      }
+
+      function closeAllOverlays() {
+        Object.values(OVERLAY_MAP).forEach((domId) => {
+          const el = document.getElementById(domId);
+          if (el) {
+            el.classList.remove('is-active');
+            clearAnimClasses(el);
+          }
+        });
+        activeOverlay = null;
+      }
+
+      function navigateTo(targetId, transitionClass, pushHistory = true) {
+        if (OVERLAY_MAP[targetId]) {
+          openOverlay(targetId, transitionClass || 'anim-dissolve-in');
+          return;
+        }
+        const nextDomId = SCREEN_MAP[targetId];
+        if (!nextDomId) return;
+
+        closeAllOverlays();
+
+        if (pushHistory && currentScreen && currentScreen !== targetId) {
+          historyStack.push(currentScreen);
+        }
+
+        const prevEl = document.getElementById(SCREEN_MAP[currentScreen]);
+        const nextEl = document.getElementById(nextDomId);
+        if (prevEl && prevEl !== nextEl) {
+          prevEl.classList.remove('is-active');
+          clearAnimClasses(prevEl);
+        }
+        if (nextEl) {
+          clearAnimClasses(nextEl);
+          nextEl.classList.add('is-active');
+          if (transitionClass) {
+            void nextEl.offsetWidth;
+            nextEl.classList.add(transitionClass);
+          }
+        }
+        currentScreen = targetId;
+        if (targetId === '74:28') renderFavManagement();
+        if (targetId === '74:2') renderFolderCounts();
+      }
+
+      function goBack() {
+        closeAllOverlays();
+        const prev = historyStack.pop() || '8:2';
+        navigateTo(prev, 'anim-dissolve-in', false);
+      }
+
+      function openOverlay(overlayId, transitionClass) {
+        const domId = OVERLAY_MAP[overlayId];
+        if (!domId) return;
+        closeAllOverlays();
+        const el = document.getElementById(domId);
+        if (!el) return;
+        clearAnimClasses(el);
+        el.classList.add('is-active');
+        if (transitionClass) {
+          void el.offsetWidth;
+          el.classList.add(transitionClass);
+        }
+        activeOverlay = overlayId;
+
+        if (overlayId === '86:2') {
+          const selected = currentScreen === '7:2'
+            ? 2
+            : favState.videoChecked.filter(Boolean).length;
+          document.getElementById('trash-selected-count').textContent = `已选 ${selected} 项`;
+        }
+      }
+
+      function swapOverlay(overlayId, transitionClass) {
+        openOverlay(overlayId, transitionClass);
+      }
+
+      function closeOverlay(overlayId) {
+        if (overlayId === '76:2') {
+          catState.editing = false;
+          renderCategoryPanel();
+        }
+        const domId = OVERLAY_MAP[overlayId];
+        if (domId) {
+          const el = document.getElementById(domId);
+          if (el) {
+            el.classList.remove('is-active');
+            clearAnimClasses(el);
+          }
+        }
+        if (activeOverlay === overlayId) activeOverlay = null;
+      }
+
+      /* ==================== Render Variable-Driven States ==================== */
+      function renderRecState() {
+        const origThumb = document.getElementById('feed-original-thumb');
+        const origMeta = document.getElementById('feed-original-meta');
+        const reduced = document.getElementById('feed-reduced-card');
+        if (recState.showOriginal) {
+          origThumb.classList.remove('hidden');
+          origMeta.classList.remove('hidden');
+          reduced.classList.add('hidden');
+        } else {
+          origThumb.classList.add('hidden');
+          origMeta.classList.add('hidden');
+          reduced.classList.remove('hidden');
+        }
+      }
+
+      function renderCategoryPanel() {
+        const editBtn = document.getElementById('btn-76-21');
+        const finishBtn = document.getElementById('btn-76-25');
+        const viewRow = document.getElementById('qa-viewing-row');
+        const editRow = document.getElementById('qa-editing-row');
+        const hintView = document.getElementById('qa-hint-viewing');
+        const hintEdit = document.getElementById('qa-hint-editing');
+
+        editBtn.classList.toggle('hidden', catState.editing);
+        finishBtn.classList.toggle('hidden', !catState.editing);
+        viewRow.classList.toggle('hidden', catState.editing);
+        editRow.classList.toggle('hidden', !catState.editing);
+        hintView.classList.toggle('hidden', catState.editing);
+        hintEdit.classList.toggle('hidden', !catState.editing);
+
+        let anyPinned = false;
+        ['Anime', 'Game', 'Music', 'Knowledge'].forEach((name) => {
+          const isPinned = !!catState.pinned[name];
+          if (isPinned) anyPinned = true;
+          const viewChip = viewRow.querySelector(`[data-pin-view="${name}"]`);
+          if (viewChip) viewChip.classList.toggle('hidden', !isPinned);
+
+          const badge = editRow.querySelector(`[data-badge="${name}"]`);
+          if (badge) {
+            const pinnedSrc = name === 'Anime'
+              ? './images/d6b23cc1ffebf229.svg'
+              : name === 'Game'
+                ? './images/e71f054f684d044f.svg'
+                : name === 'Music'
+                  ? './images/a6eb27a8d9554938.svg'
+                  : './images/d6b23cc1ffebf229.svg';
+            badge.src = isPinned ? pinnedSrc : './images/54537a735162ed0d.svg';
+          }
+        });
+        document.getElementById('qa-empty-msg').classList.toggle('hidden', anyPinned);
+      }
+
+      function renderFolderCounts() {
+        document.getElementById('folder-count-1').textContent = `${favState.folderCounts[1]} 个视频`;
+        document.getElementById('folder-count-2').textContent = `${favState.folderCounts[2]} 个视频`;
+        document.getElementById('folder-count-3').textContent = `${favState.folderCounts[3]} 个视频`;
+      }
+
+      function renderFavManagement() {
+        const active = favState.activeFolder;
+        const activeCount = favState.folderCounts[active] || 0;
+        const selectedCount = favState.videoChecked.filter(Boolean).length;
+
+        document.getElementById('fm-folder-title').textContent = favState.folderNames[active];
+        document.getElementById('fm-folder-count').textContent = `${activeCount} 个视频`;
+        document.getElementById('fm-selected-count').textContent = `已选 ${selectedCount} 项`;
+        document.getElementById('trash-selected-count').textContent = `已选 ${selectedCount} 项`;
+
+        const allChecked = selectedCount > 0 && selectedCount === activeCount;
+        const allBox = document.getElementById('fm-all-checkbox');
+        const allIcon = document.getElementById('fm-all-check-icon');
+        allBox.classList.toggle('is-checked', allChecked);
+        allIcon.classList.toggle('hidden', !allChecked);
+
+        const opacity = selectedCount > 0 ? '1' : '0.46';
+        document.getElementById('btn-86-8').style.opacity = opacity;
+        document.getElementById('btn-74-262').style.opacity = opacity;
+
+        document.querySelectorAll('#screen-74-28 .fm-video-card').forEach((row) => {
+          const idx = Number(row.dataset.videoIdx);
+          const visible = favState.videoFolders[idx] === active;
+          const checked = !!favState.videoChecked[idx];
+          row.classList.toggle('hidden', !visible);
+          row.classList.toggle('is-selected', checked);
+          const box = row.querySelector('.fm-checkbox');
+          const icon = row.querySelector('.fm-checkbox img');
+          box.classList.toggle('is-checked', checked);
+          icon.classList.toggle('hidden', !checked);
+        });
+
+        document.getElementById('fm-empty-state').classList.toggle('hidden', activeCount !== 0);
+        document.getElementById('fm-dialog-layer').classList.toggle('hidden', !favState.dialogOpen);
+
+        [1, 2, 3].forEach((fid) => {
+          const destBtn = document.querySelector(`#fm-move-sheet [data-dest-folder="${fid}"]`);
+          if (destBtn) destBtn.classList.toggle('hidden', fid === active);
+        });
+      }
+
+      /* ==================== Gesture Helper (ON_DRAG + Long Press) ==================== */
+      function bindDrag(el, onDragCallback) {
+        if (!el) return;
+        let startX = null;
+        let dragged = false;
+        el.addEventListener('pointerdown', (e) => {
+          startX = e.clientX;
+          dragged = false;
+        });
+        el.addEventListener('pointermove', (e) => {
+          if (startX === null) return;
+          if (Math.abs(e.clientX - startX) > 26) {
+            dragged = true;
+            startX = null;
+            el.dataset.suppressClick = '1';
+            setTimeout(() => { delete el.dataset.suppressClick; }, 60);
+            onDragCallback();
+          }
+        });
+        el.addEventListener('pointerup', () => { startX = null; });
+        el.addEventListener('pointercancel', () => { startX = null; });
+      }
+
+      function shouldSuppress(el) {
+        return el && el.dataset.suppressClick === '1';
+      }
+
+      /* ==================== Wire All Prototype Clicks ==================== */
+
+      // Screen 1:2 (PlaybackScreen)
+      document.getElementById('btn-1-92').addEventListener('click', () => navigateTo('8:2', 'anim-push-left-in'));
+      document.getElementById('btn-1-97').addEventListener('click', () => openOverlay('20:377', 'anim-dissolve-in'));
+      document.getElementById('btn-20-7').addEventListener('click', () => openOverlay('20:377', 'anim-dissolve-in'));
+      const btn1_149 = document.getElementById('btn-1-149');
+      btn1_149.addEventListener('click', () => { if (!shouldSuppress(btn1_149)) navigateTo('8:2', 'anim-push-left-in'); });
+      bindDrag(btn1_149, () => navigateTo('7:2', 'anim-push-left-in'));
+      document.getElementById('btn-1-147').addEventListener('click', () => navigateTo('7:2', 'anim-push-left-in'));
+      document.getElementById('btn-20-36').addEventListener('click', () => openOverlay('20:220', 'anim-dissolve-in'));
+
+      // Screen 7:2 (FavoriteScreen)
+      document.getElementById('btn-7-25').addEventListener('click', () => navigateTo('1:2', 'anim-push-right-in'));
+      ['btn-20-12', 'btn-20-14', 'btn-20-16', 'btn-20-18'].forEach((id) => {
+        document.getElementById(id).addEventListener('click', () => openOverlay('20:337', 'anim-dissolve-in'));
+      });
+      const btn7_136 = document.getElementById('btn-7-136');
+      btn7_136.addEventListener('click', () => { if (!shouldSuppress(btn7_136)) navigateTo('8:2', 'anim-push-left-in'); });
+      bindDrag(btn7_136, () => navigateTo('8:2', 'anim-push-left-in'));
+      const btn7_132 = document.getElementById('btn-7-132');
+      btn7_132.addEventListener('click', () => { if (!shouldSuppress(btn7_132)) navigateTo('1:2', 'anim-push-right-in'); });
+      bindDrag(btn7_132, () => navigateTo('1:2', 'anim-push-right-in'));
+      document.getElementById('btn-20-40').addEventListener('click', () => openOverlay('20:220', 'anim-dissolve-in'));
+      document.getElementById('btn-7-118').addEventListener('click', () => navigateTo('74:2'));
+      document.getElementById('btn-7-124').addEventListener('click', () => openOverlay('86:2', 'anim-dissolve-in'));
+
+      // Screen 8:2 (FeedScreen)
+      document.getElementById('btn-60-9-a').addEventListener('click', () => openOverlay('60:2', 'anim-move-right-in'));
+      document.getElementById('btn-20-31').addEventListener('click', () => navigateTo('107:2', 'anim-dissolve-in'));
+      document.getElementById('btn-8-29').addEventListener('click', () => navigateTo('75:2'));
+      document.getElementById('btn-8-42').addEventListener('click', () => navigateTo('83:2'));
+      document.getElementById('btn-8-45').addEventListener('click', () => navigateTo('83:52'));
+      document.getElementById('btn-8-55').addEventListener('click', () => openOverlay('76:2', 'anim-move-left-in'));
+
+      const btn8_63 = document.getElementById('btn-8-63');
+      let holdTimer = null;
+      let holdTriggered = false;
+      btn8_63.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('#btn-85-28')) return;
+        holdTriggered = false;
+        if (recState.showOriginal) {
+          holdTimer = setTimeout(() => {
+            holdTriggered = true;
+            openOverlay('85:2', 'anim-move-top-in');
+          }, 500);
+        }
+      });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach((evt) => {
+        btn8_63.addEventListener(evt, () => {
+          if (holdTimer) { clearTimeout(holdTimer); holdTimer = null; }
+        });
+      });
+      bindDrag(btn8_63, () => {
+        if (holdTimer) { clearTimeout(holdTimer); holdTimer = null; }
+        navigateTo('1:2', 'anim-smart-in');
+      });
+      btn8_63.addEventListener('click', (e) => {
+        if (e.target.closest('#btn-85-28')) return;
+        if (holdTriggered || shouldSuppress(btn8_63)) {
+          holdTriggered = false;
+          return;
+        }
+        if (recState.showOriginal) {
+          navigateTo('1:2', 'anim-push-right-in');
+        }
+      });
+
+      document.getElementById('btn-85-28').addEventListener('click', (e) => {
+        e.stopPropagation();
+        recState.reduced = false;
+        recState.showOriginal = true;
+        renderRecState();
+      });
+
+      const btn8_192 = document.getElementById('btn-8-192');
+      btn8_192.addEventListener('click', () => { if (!shouldSuppress(btn8_192)) navigateTo('1:2', 'anim-push-right-in'); });
+      bindDrag(btn8_192, () => navigateTo('7:2', 'anim-push-right-in'));
+      document.getElementById('btn-8-194').addEventListener('click', () => navigateTo('7:2', 'anim-push-right-in'));
+      document.getElementById('btn-20-44').addEventListener('click', () => openOverlay('20:220', 'anim-dissolve-in'));
+      document.getElementById('btn-8-170').addEventListener('click', () => navigateTo('68:2'));
+      document.getElementById('btn-8-176').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-8-179').addEventListener('click', () => navigateTo('68:28'));
+      document.getElementById('btn-8-185').addEventListener('click', () => navigateTo('68:54'));
+
+      // Screen 67:2 (Video submission)
+      document.getElementById('btn-67-6').addEventListener('click', goBack);
+
+      // Screen 68:2 (Dynamics)
+      document.getElementById('btn-68-86').addEventListener('click', () => navigateTo('1:2'));
+      document.getElementById('btn-68-6').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-68-15').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-68-18').addEventListener('click', () => navigateTo('68:28'));
+      document.getElementById('btn-68-23').addEventListener('click', () => navigateTo('68:54'));
+
+      // Screen 68:28 (Discover)
+      const btn68_111 = document.getElementById('btn-68-111');
+      btn68_111.addEventListener('click', () => { if (!shouldSuppress(btn68_111)) openOverlay('20:266', 'anim-dissolve-in'); });
+      bindDrag(btn68_111, () => openOverlay('20:320', 'anim-smart-in'));
+      document.getElementById('btn-68-32').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-68-36').addEventListener('click', () => navigateTo('68:2'));
+      document.getElementById('btn-68-41').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-68-49').addEventListener('click', () => navigateTo('68:54'));
+
+      // Screen 68:54 (Mine)
+      document.getElementById('btn-68-58').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-68-62').addEventListener('click', () => navigateTo('68:2'));
+      document.getElementById('btn-68-67').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-68-70').addEventListener('click', () => navigateTo('68:28'));
+
+      // Screen 74:2 (My Favorite Folders)
+      document.getElementById('btn-74-120').addEventListener('click', () => navigateTo('68:54'));
+      function openFolder(folderIdx) {
+        favState.activeFolder = folderIdx;
+        favState.videoChecked = [false, false, false, false, false, false];
+        favState.dialogOpen = false;
+        navigateTo('74:28');
+      }
+      document.getElementById('btn-74-140').addEventListener('click', () => openFolder(1));
+      document.getElementById('btn-74-147').addEventListener('click', () => openFolder(2));
+      document.getElementById('btn-74-154').addEventListener('click', () => openFolder(3));
+      document.getElementById('btn-74-6').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-74-10').addEventListener('click', () => navigateTo('68:2'));
+      document.getElementById('btn-74-15').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-74-18').addEventListener('click', () => navigateTo('68:28'));
+      document.getElementById('btn-74-23').addEventListener('click', () => navigateTo('68:54'));
+
+      // Screen 74:28 (Favorite Management)
+      document.getElementById('btn-74-124').addEventListener('click', () => {
+        favState.dialogOpen = false;
+        navigateTo('74:2');
+      });
+      document.getElementById('btn-86-8').addEventListener('click', () => openOverlay('86:2', 'anim-dissolve-in'));
+      document.getElementById('btn-74-177').addEventListener('click', () => {
+        const active = favState.activeFolder;
+        const activeCount = favState.folderCounts[active] || 0;
+        const selectedCount = favState.videoChecked.filter(Boolean).length;
+        const allChecked = selectedCount > 0 && selectedCount === activeCount;
+        favState.videoChecked = favState.videoFolders.map((f) => (!allChecked && f === active));
+        renderFavManagement();
+      });
+      document.querySelectorAll('#screen-74-28 .fm-video-card').forEach((row) => {
+        row.addEventListener('click', () => {
+          const idx = Number(row.dataset.videoIdx);
+          favState.videoChecked[idx] = !favState.videoChecked[idx];
+          renderFavManagement();
+        });
+      });
+      document.getElementById('btn-74-262').addEventListener('click', () => {
+        const selectedCount = favState.videoChecked.filter(Boolean).length;
+        if (selectedCount > 0) {
+          favState.dialogOpen = true;
+          renderFavManagement();
+        }
+      });
+      document.getElementById('btn-74-271').addEventListener('click', () => {
+        favState.dialogOpen = false;
+        renderFavManagement();
+      });
+      document.getElementById('btn-74-281').addEventListener('click', () => {
+        favState.dialogOpen = false;
+        renderFavManagement();
+      });
+      document.querySelectorAll('#fm-move-sheet [data-dest-folder]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const dest = Number(btn.dataset.destFolder);
+          const src = favState.activeFolder;
+          let moved = 0;
+          favState.videoChecked.forEach((checked, idx) => {
+            if (checked && favState.videoFolders[idx] === src) {
+              favState.videoFolders[idx] = dest;
+              moved++;
+            }
+          });
+          favState.folderCounts[src] = Math.max(0, (favState.folderCounts[src] || 0) - moved);
+          favState.folderCounts[dest] = (favState.folderCounts[dest] || 0) + moved;
+          favState.videoChecked = [false, false, false, false, false, false];
+          favState.dialogOpen = false;
+          renderFavManagement();
+          renderFolderCounts();
+        });
+      });
+      document.getElementById('btn-74-33').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-74-37').addEventListener('click', () => navigateTo('68:2'));
+      document.getElementById('btn-74-42').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-74-45').addEventListener('click', () => navigateTo('68:28'));
+      document.getElementById('btn-74-50').addEventListener('click', () => navigateTo('68:54'));
+
+      // Screen 75:2 (Messages)
+      document.getElementById('btn-75-5').addEventListener('click', goBack);
+
+      // Screen 83:2 (Follow)
+      document.getElementById('btn-83-13').addEventListener('click', () => openOverlay('60:2', 'anim-move-right-in'));
+      const btn83_15 = document.getElementById('btn-83-15');
+      btn83_15.addEventListener('click', () => { if (!shouldSuppress(btn83_15)) openOverlay('20:266', 'anim-dissolve-in'); });
+      bindDrag(btn83_15, () => openOverlay('20:220', 'anim-move-right-in'));
+      document.getElementById('btn-83-5').addEventListener('click', () => navigateTo('75:2'));
+      document.getElementById('btn-83-21').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-83-26').addEventListener('click', () => navigateTo('83:52'));
+      document.getElementById('btn-83-109').addEventListener('click', () => navigateTo('1:2'));
+      document.getElementById('btn-83-30').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-83-39').addEventListener('click', () => navigateTo('67:2'));
+
+      // Screen 83:52 (Trending)
+      document.getElementById('btn-83-63').addEventListener('click', () => openOverlay('60:2', 'anim-move-right-in'));
+      const btn83_65 = document.getElementById('btn-83-65');
+      btn83_65.addEventListener('click', () => { if (!shouldSuppress(btn83_65)) openOverlay('20:266', 'anim-dissolve-in'); });
+      bindDrag(btn83_65, () => openOverlay('20:320', 'anim-smart-in'));
+      document.getElementById('btn-83-55').addEventListener('click', () => navigateTo('75:2'));
+      document.getElementById('btn-83-71').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-83-74').addEventListener('click', () => navigateTo('83:2'));
+      document.getElementById('btn-83-80').addEventListener('click', () => navigateTo('8:2'));
+      document.getElementById('btn-83-84').addEventListener('click', () => navigateTo('68:2'));
+      document.getElementById('btn-83-89').addEventListener('click', () => navigateTo('67:2'));
+      document.getElementById('btn-83-92').addEventListener('click', () => navigateTo('68:28'));
+      document.getElementById('btn-83-97').addEventListener('click', () => navigateTo('74:2'));
+
+      // Screen 107:2 (Search)
+      document.getElementById('btn-107-4').addEventListener('click', goBack);
+      document.getElementById('btn-107-7').addEventListener('click', () => openOverlay('20:320', 'anim-dissolve-in'));
+
+      // Overlays generic close & horizontal scroll-to
+      document.querySelectorAll('[data-close-overlay]').forEach((btn) => {
+        btn.addEventListener('click', () => closeOverlay(btn.dataset.closeOverlay));
+      });
+      document.querySelectorAll('[data-scroll-target]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = document.getElementById(btn.dataset.scrollTarget);
+          if (card && card.parentElement) {
+            card.parentElement.scrollTo({ left: card.offsetLeft, behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Overlay 20:220 actions
+      document.getElementById('btn-20-253').addEventListener('click', () => navigateTo('1:2', 'anim-push-right-in'));
+      document.getElementById('btn-20-255').addEventListener('click', () => navigateTo('7:2', 'anim-push-left-in'));
+      document.getElementById('btn-20-257').addEventListener('click', () => navigateTo('8:2', 'anim-push-left-in'));
+
+      // Overlay 20:266 & 20:320 swaps
+      document.getElementById('btn-20-299').addEventListener('click', () => swapOverlay('20:320', 'anim-dissolve-in'));
+      document.getElementById('btn-20-335').addEventListener('click', () => swapOverlay('20:266', 'anim-dissolve-in'));
+
+      // Overlay 20:337 timeline -> player
+      document.getElementById('btn-20-369').addEventListener('click', () => navigateTo('1:2', 'anim-push-right-in'));
+
+      // Overlay 76:2 category panel state
+      document.getElementById('btn-76-3').addEventListener('click', () => closeOverlay('76:2'));
+      document.getElementById('btn-76-11').addEventListener('click', () => closeOverlay('76:2'));
+      document.getElementById('btn-76-21').addEventListener('click', () => {
+        catState.editing = true;
+        renderCategoryPanel();
+      });
+      document.getElementById('btn-76-25').addEventListener('click', () => {
+        catState.editing = false;
+        renderCategoryPanel();
+      });
+      document.querySelectorAll('[data-toggle-shortcut]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.toggleShortcut;
+          catState.pinned[key] = !catState.pinned[key];
+          renderCategoryPanel();
+        });
+      });
+
+      // Overlay 85:2 reduce similar content
+      document.getElementById('btn-85-9').addEventListener('click', () => {
+        recState.showOriginal = false;
+        recState.reduced = true;
+        renderRecState();
+        closeOverlay('85:2');
+      });
+
+      // Overlay 86:2 move to trash
+      document.getElementById('btn-86-21').addEventListener('click', () => {
+        if (currentScreen === '74:28') {
+          const active = favState.activeFolder;
+          let removed = 0;
+          favState.videoChecked.forEach((checked, idx) => {
+            if (checked && favState.videoFolders[idx] === active) {
+              favState.videoFolders[idx] = -1;
+              removed++;
+            }
+          });
+          favState.folderCounts[active] = Math.max(0, (favState.folderCounts[active] || 0) - removed);
+          favState.videoChecked = [false, false, false, false, false, false];
+          renderFavManagement();
+          renderFolderCounts();
+        }
+        closeOverlay('86:2');
+      });
+
+      renderRecState();
+      renderCategoryPanel();
+      renderFolderCounts();
+      renderFavManagement();
+    })();
+  </script>
+</body>
+</html>
